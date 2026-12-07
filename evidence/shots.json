@@ -1,0 +1,1087 @@
+[
+  {
+    "name": "01-card-0img",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-01",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 1",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796635320000,
+          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 3,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "38 minutes ago",
+          "liked": false,
+          "count": 3,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "caption": "AC1 card type 0 images: header, clamped body, tags, like; no grid block"
+  },
+  {
+    "name": "02-card-1img",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-02",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-03",
+          "nickname": "Member 2",
+          "company": "Demo Co. 3",
+          "position": "Ops Manager",
+          "verified": true,
+          "created_at": 1796633100000,
+          "body": "Voyage log sample #2. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "policy_briefing"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 6,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "1 hours ago",
+          "liked": false,
+          "count": 6,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "caption": "AC1 card type 1 image: original aspect ratio (800x500), capped at 2/3 width"
+  },
+  {
+    "name": "03-card-4img",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-03",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-04",
+          "nickname": "Member 3",
+          "company": "Demo Co. 4",
+          "position": "Founder",
+          "verified": false,
+          "created_at": 1796630880000,
+          "body": "Voyage log sample #3. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "member_news"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 9,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "1 hours ago",
+          "liked": false,
+          "count": 9,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "caption": "AC1 card type 4 images: two-column grid, cover-cropped cells"
+  },
+  {
+    "name": "04-card-9img",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-04",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-05",
+          "nickname": "Member 4",
+          "company": "Demo Co. 5",
+          "position": "BD Rep",
+          "verified": true,
+          "created_at": 1796628660000,
+          "body": "Voyage log sample #4. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "recruitment"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 1000
+            }
+          ],
+          "event": null,
+          "like_count": 12,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "2 hours ago",
+          "liked": false,
+          "count": 12,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "caption": "AC1 card type 9 images: three-column square grid"
+  },
+  {
+    "name": "05-fulltext-collapsed",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-01",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 1",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796635320000,
+          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 3,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "38 minutes ago",
+          "liked": false,
+          "count": 3,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "tap_expect": [
+      {
+        "selector": "#card-0 >> .card__more",
+        "text": "Full text"
+      }
+    ],
+    "caption": "body clamped to 6 lines with Full text control (scope: collapsed beyond 6 lines)"
+  },
+  {
+    "name": "06-fulltext-expanded",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-01",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 1",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796635320000,
+          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 3,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "38 minutes ago",
+          "liked": false,
+          "count": 3,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "tap": [
+      "#card-0 >> .card__more"
+    ],
+    "tap_wait": 800,
+    "tap_expect": [
+      {
+        "selector": "#card-0 >> .card__more",
+        "text": "Collapse"
+      }
+    ],
+    "caption": "after tapping Full text: clamp removed, control flips to Collapse"
+  },
+  {
+    "name": "07-event-card",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-05",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-06",
+          "nickname": "Member 5",
+          "company": "Demo Co. 1",
+          "position": "CEO",
+          "verified": false,
+          "created_at": 1796376000000,
+          "body": "Voyage log sample #5. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "industry_exchange"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 1600,
+              "h": 400
+            }
+          ],
+          "event": {
+            "event_id": "evt-101",
+            "title": "December Member Open Day",
+            "date": "2026-12-18",
+            "location": "Hall A"
+          },
+          "like_count": 15,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "3 days ago",
+          "liked": false,
+          "count": 15,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "caption": "associated event mini-card (title / date / venue / Event details entry); also the ultra-wide 1600x400 single image"
+  },
+  {
+    "name": "08-mine-review",
+    "data": {
+      "tab": "mine",
+      "feedList": [
+        {
+          "id": "post-06",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-07",
+          "nickname": "Member 6",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": true,
+          "created_at": 1796624220000,
+          "body": "Voyage log sample #6. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "industry_exchange"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 18,
+          "liked_by_me": false,
+          "review_status": "pending_review",
+          "review_reason": null,
+          "author_is_me": true,
+          "time_text": "3 hours ago",
+          "liked": false,
+          "count": 18,
+          "highlight": false
+        },
+        {
+          "id": "post-07",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-01",
+          "nickname": "Member 7",
+          "company": "Demo Co. 3",
+          "position": "Ops Manager",
+          "verified": false,
+          "created_at": 1796622000000,
+          "body": "Voyage log sample #7. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 21,
+          "liked_by_me": false,
+          "review_status": "rejected",
+          "review_reason": "Image rights unclear, please re-upload with a licensed photo.",
+          "author_is_me": true,
+          "time_text": "4 hours ago",
+          "liked": false,
+          "count": 21,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "caption": "Mine tab: under-review badge on pending post; rejected post shows reason and Delete button (scope: Mine states)"
+  },
+  {
+    "name": "09-tag-filter",
+    "data": {
+      "tag": "site_visit",
+      "feedList": [
+        {
+          "id": "post-01",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 1",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796635320000,
+          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 3,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "38 minutes ago",
+          "liked": false,
+          "count": 3,
+          "highlight": false
+        },
+        {
+          "id": "post-08",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 8",
+          "company": "Demo Co. 4",
+          "position": "Founder",
+          "verified": true,
+          "created_at": 1796619780000,
+          "body": "Voyage log sample #8. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 24,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "4 hours ago",
+          "liked": false,
+          "count": 24,
+          "highlight": false
+        },
+        {
+          "id": "post-15",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 15",
+          "company": "Demo Co. 1",
+          "position": "CEO",
+          "verified": false,
+          "created_at": 1796604240000,
+          "body": "Voyage log sample #15. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 45,
+          "liked_by_me": true,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "9 hours ago",
+          "liked": true,
+          "count": 45,
+          "highlight": false
+        },
+        {
+          "id": "post-21",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-01",
+          "nickname": "Member 21",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796117220000,
+          "body": "Voyage log sample #21. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 63,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "6 days ago",
+          "liked": false,
+          "count": 63,
+          "highlight": false
+        },
+        {
+          "id": "post-26",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-06",
+          "nickname": "Member 26",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": true,
+          "created_at": 1796029140000,
+          "body": "Voyage log sample #26. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 78,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "2026-11-30",
+          "liked": false,
+          "count": 78,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "caption": "horizontal tag filter: Site Visit chip active, list carries only tagged posts (scope: All + 6 preset tags)"
+  },
+  {
+    "name": "10-pin-postid",
+    "query": "post_id=post-26",
+    "wait": 900,
+    "caption": "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top with highlight outline"
+  },
+  {
+    "name": "11-default-feed",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-01",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 1",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796635320000,
+          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 3,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "38 minutes ago",
+          "liked": false,
+          "count": 3,
+          "highlight": false
+        },
+        {
+          "id": "post-02",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-03",
+          "nickname": "Member 2",
+          "company": "Demo Co. 3",
+          "position": "Ops Manager",
+          "verified": true,
+          "created_at": 1796633100000,
+          "body": "Voyage log sample #2. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "policy_briefing"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 6,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "1 hours ago",
+          "liked": false,
+          "count": 6,
+          "highlight": false
+        },
+        {
+          "id": "post-03",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-04",
+          "nickname": "Member 3",
+          "company": "Demo Co. 4",
+          "position": "Founder",
+          "verified": false,
+          "created_at": 1796630880000,
+          "body": "Voyage log sample #3. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "member_news"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 9,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "1 hours ago",
+          "liked": false,
+          "count": 9,
+          "highlight": false
+        },
+        {
+          "id": "post-04",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-05",
+          "nickname": "Member 4",
+          "company": "Demo Co. 5",
+          "position": "BD Rep",
+          "verified": true,
+          "created_at": 1796628660000,
+          "body": "Voyage log sample #4. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "recruitment"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 1000
+            }
+          ],
+          "event": null,
+          "like_count": 12,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "2 hours ago",
+          "liked": false,
+          "count": 12,
+          "highlight": false
+        },
+        {
+          "id": "post-06",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-07",
+          "nickname": "Member 6",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": true,
+          "created_at": 1796624220000,
+          "body": "Voyage log sample #6. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "industry_exchange"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 18,
+          "liked_by_me": false,
+          "review_status": "pending_review",
+          "review_reason": null,
+          "author_is_me": true,
+          "time_text": "3 hours ago",
+          "liked": false,
+          "count": 18,
+          "highlight": false
+        },
+        {
+          "id": "post-07",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-01",
+          "nickname": "Member 7",
+          "company": "Demo Co. 3",
+          "position": "Ops Manager",
+          "verified": false,
+          "created_at": 1796622000000,
+          "body": "Voyage log sample #7. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 21,
+          "liked_by_me": false,
+          "review_status": "rejected",
+          "review_reason": "Image rights unclear, please re-upload with a licensed photo.",
+          "author_is_me": true,
+          "time_text": "4 hours ago",
+          "liked": false,
+          "count": 21,
+          "highlight": false
+        },
+        {
+          "id": "post-08",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 8",
+          "company": "Demo Co. 4",
+          "position": "Founder",
+          "verified": true,
+          "created_at": 1796619780000,
+          "body": "Voyage log sample #8. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 24,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "4 hours ago",
+          "liked": false,
+          "count": 24,
+          "highlight": false
+        },
+        {
+          "id": "post-09",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-03",
+          "nickname": "Member 9",
+          "company": "Demo Co. 5",
+          "position": "BD Rep",
+          "verified": false,
+          "created_at": 1796617560000,
+          "body": "Voyage log sample #9. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "policy_briefing"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 1000
+            }
+          ],
+          "event": null,
+          "like_count": 27,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "5 hours ago",
+          "liked": false,
+          "count": 27,
+          "highlight": false
+        },
+        {
+          "id": "post-11",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-05",
+          "nickname": "Member 11",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796613120000,
+          "body": "Voyage log sample #11. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "member_news"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            }
+          ],
+          "event": null,
+          "like_count": 33,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "6 hours ago",
+          "liked": false,
+          "count": 33,
+          "highlight": false
+        },
+        {
+          "id": "post-12",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-06",
+          "nickname": "Member 12",
+          "company": "Demo Co. 3",
+          "position": "Ops Manager",
+          "verified": true,
+          "created_at": 1796610900000,
+          "body": "Voyage log sample #12. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "recruitment"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-2.png",
+              "w": 800,
+              "h": 1000
+            },
+            {
+              "url": "/assets/shot-3.png",
+              "w": 800,
+              "h": 500
+            },
+            {
+              "url": "/assets/shot-4.png",
+              "w": 800,
+              "h": 800
+            },
+            {
+              "url": "/assets/shot-1.png",
+              "w": 800,
+              "h": 1000
+            }
+          ],
+          "event": null,
+          "like_count": 36,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "7 hours ago",
+          "liked": false,
+          "count": 36,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 800,
+    "caption": "AC5 default view at 388x844: publish FAB stacked above the concierge entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)"
+  },
+  {
+    "name": "12-unauthorized",
+    "data": {
+      "authorized": false
+    },
+    "wait": 700,
+    "caption": "unauthenticated visitor sees guided authorisation empty state (scope: unauthenticated empty state)"
+  }
+]

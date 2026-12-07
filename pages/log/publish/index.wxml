@@ -1,0 +1,4 @@
+<view class="stub">
+  <view class="stub__title">Publish</view>
+  <view class="stub__note">{{note}}</view>
+</view>

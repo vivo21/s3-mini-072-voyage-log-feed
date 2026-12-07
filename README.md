@@ -1,0 +1,127 @@
+【Ticket 2268 · S3-MINI-072 Voyage Log Feed Page】delivering / 2026-12-07
+
+# Voyage Log Feed — `pages/log/feed` (WeChat Mini Program)
+
+Native WeChat Mini Program + TypeScript + TDesign Mini Program components, as
+the ticket's technical conventions require. All data comes from an in-repo
+mock store shaped exactly like the future backend endpoints, so the page runs
+offline with zero configuration.
+
+## Run it (WeChat DevTools)
+
+1. Import this directory as a Mini Program project (AppID: the public test
+   AppID `wx00482a5956d70b34` is pre-filled in `project.config.json`; any
+   test AppID works).
+2. `Tools → Build npm` in the IDE (equivalently `cli build-npm`). This
+   generates `miniprogram_npm/tdesign-miniprogram/…` from the single
+   dependency `tdesign-miniprogram@1.18.0` (+ `tslib`). The compiled
+   `miniprogram_npm/` is committed, so a fresh clone runs without any npm
+   step.
+3. Compile and run. The entry page is `pages/log/feed/index`.
+
+TypeScript note: the project compiles TS **itself** (`tsc -p tsconfig.json`
+emits CJS next to each `.ts`, `outDir: "."`); the IDE does not use
+`useCompilerPlugins` — that combination breaks DevTools automation, see
+`D:/ClawHunt/toolbox/wx-miniprogram-page/README.md`. Committed `.js` files
+are generated artifacts; `.ts` files are the source.
+
+## Run the tests
+
+```
+npm install          # dev dependency: typescript only (build-time)
+npm test             # = tsc -p tsconfig.json && node --test "tests/*.test.js"
+```
+
+44 tests, node:test against the compiled CommonJS output — no jest, no
+jsdom, no miniprogram-simulate; core logic (like manager, pinning, grid
+rule, relative time, layout, mock dataset, store) is plain TS modules with
+no `wx` calls, so unit tests need no simulator.
+
+Reverse validation (proof the tests actually catch regressions):
+
+```
+node scripts/mutcheck.cjs   # injects 8 known defects into the compiled
+                            # core; each must turn its test red
+```
+
+Expected: `8/8 mutants killed` (M1 no-rollback, M2 rollback-point drift,
+M3 first-state-instead-of-final request body, M4 generation-guard off,
+M5 pin no-op, M6 7-day boundary off-by-one, M7 5-image grid band,
+M8 FAB/concierge overlap).
+
+## Reproduce the screenshots
+
+```
+node scripts/make-shots.cjs     # builds evidence/shots.json from the SAME
+                                # compiled mock-data + relative-time modules
+node ../../toolbox/wx-miniprogram-page/scripts/wxshot.cjs \
+     --project . --appid wx00482a5956d70b34 --page pages/log/feed/index \
+     --shots evidence/shots.json --out evidence/screenshots
+```
+
+Requires WeChat DevTools with the automation port (`cli auto`). Twelve
+screenshots; `evidence/screenshots/shots.json` records file, bytes, real
+sha256 and a caption per shot. Shots 05/06 additionally assert the DOM text
+after tapping (`tap_expect`: `Full text` → `Collapse`), so the expansion
+screenshot carries machine-checked proof the toggle really fired.
+
+## What is where
+
+| Path | Role |
+|---|---|
+| `pages/log/feed/` | the feed page: tabs, tag filter, pagination, deep-link pinning, floating entries |
+| `components/feed-card/` | one card: header, clamped body + Full text, tags, review states, like |
+| `components/image-grid/` | image grid: 1-image original-ratio / 2–4 two-col / 5–9 three-col, `wx.previewImage` on tap |
+| `core/like-manager.ts` | optimistic like: 300 ms coalescing window, rollback, toast, generation guard |
+| `core/pin.ts` | deep-link pin-to-front + 2 s highlight |
+| `core/grid-rule.ts` | the 0/1/2–4/5–9 column rule (pure) |
+| `core/relative-time.ts` | just now / N min / N hour / N day, date past 7 days |
+| `core/layout.ts` | single source of FAB and concierge geometry (AC5) |
+| `core/tag-config.ts` | All + the six preset tags |
+| `core/mock-data.ts` | 31 fictional posts: 0×8, 1×8, 4×8, 9×7 images; pending/rejected samples; all three time buckets |
+| `services/feed-store.ts` | in-memory store behind the endpoint shapes (paging, tab/tag filters, like persistence, delete 404) |
+| `services/feed-api.ts` | the ONLY module the page imports for server access — the swap-in point below |
+| `tests/` | 8 files, 44 tests; each filename names the AC it guards |
+| `scripts/mutcheck.cjs` | defect injection harness (SOP 4.4) |
+| `evidence/` | shots.json manifest + 12 screenshots |
+
+## Acceptance criteria → evidence
+
+| AC | Implementation | Unit test | Screenshot |
+|---|---|---|---|
+| 1. four card types (0/1/4/9 images) | `core/grid-rule.ts`, `components/image-grid/` | `image-grid.test.js`, `mock-dataset.test.js` | `01`–`04` |
+| 2. like failure rolls back state and count | `core/like-manager.ts` (snapshot before window, restore on reject, toast) | `like-rollback.test.js` (rejecting setLike stub via `transportOverrides`) | — (AC names the test) |
+| 3. three taps in 300 ms → one request | `core/like-manager.ts` (fixed window from first tap, request body = final state) | `like-coalesce.test.js` | — |
+| 4. `?post_id=` opens with that post on top | `core/pin.ts`, `loadPinned` in the page (single-post endpoint even when the post is off page 1) | `deep-link.test.js` (post-26 is older than page 1) | `10-pin-postid.png` |
+| 5. publish FAB and concierge entry do not overlap | `core/layout.ts` (FAB bottom = concierge bottom + size + 16 rpx) | `layout.test.js` (gap ≥ 16, M8 mutant) | `11-default-feed.png` |
+
+## Integration points (mock → real backend)
+
+Everything server-shaped funnels through `services/feed-api.ts`. Replace its
+four methods with `wx.request` calls; the page, components and core never
+touch transport:
+
+| FeedApi method | Future endpoint | Notes |
+|---|---|---|
+| `listPosts({tab, tag, cursor, pageSize})` | `GET /api/mini/posts` | response contract: `{items, has_more, next_cursor}` (see `core/types.ts` `ListResponse`); `tab=all` returns approved posts only, `tab=mine` adds own pending/rejected |
+| `getPost(postId)` | `GET /api/mini/posts/{id}` | deep-link pin (AC4) depends on this working for posts outside page 1 |
+| `setLike(postId, {liked, count})` | `PUT /api/mini/posts/{id}/like` | body carries the **final** coalesced state; any rejection triggers rollback |
+| `deletePost(postId)` | `DELETE /api/mini/posts/{id}` | Mine-tab rejected-post delete; 404 on double delete |
+
+Auth: the page reads `getApp().globalData.authorized`; wire `wx.login` +
+session exchange there. The unauthenticated empty state (screenshot `12`) is
+already driven by that flag.
+
+## Data hygiene
+
+All authors/companies are fictional (`Member N`, `Demo Co. N`); no real
+personal or enterprise data; the client name appears nowhere. Images are
+generated placeholder PNGs under `assets/` (no network at runtime).
+
+## Environment facts (as measured)
+
+- Node.js v22.23.4, TypeScript 7.0.2 (compiled with
+  `node .../typescript/bin/tsc -p tsconfig.json`), tdesign-miniprogram 1.18.0.
+- WeChat DevTools 2.02.2611301, base library 3.6.4, test AppID
+  `wx00482a5956d70b34`.
+- Test run on 2026-12-07: 44/44 pass; `mutcheck.cjs`: 8/8 killed.

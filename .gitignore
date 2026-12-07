@@ -1,0 +1,5 @@
+# 依赖与工具缓存不属于交付；miniprogram_npm/ 是构建产物但**故意入库**，
+# 让审核方 clone 后无需任何 npm 步骤即可编译（README「Run it」第 2 步说明）。
+node_modules/
+*.tsbuildinfo
+.DS_Store

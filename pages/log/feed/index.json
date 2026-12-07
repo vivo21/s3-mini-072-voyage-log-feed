@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "Voyage Log",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "t-tabs": "/miniprogram_npm/tdesign-miniprogram/tabs/tabs",
+    "t-tab-panel": "/miniprogram_npm/tdesign-miniprogram/tab-panel/tab-panel",
+    "feed-card": "/components/feed-card/feed-card"
+  }
+}

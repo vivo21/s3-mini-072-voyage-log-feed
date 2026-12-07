@@ -1,0 +1,166 @@
+.card {
+  background: #ffffff;
+  margin: 20rpx 24rpx;
+  border-radius: 16rpx;
+  padding: 24rpx;
+}
+.card--highlight {
+  border: 2rpx solid #0052d9;
+  box-shadow: 0 0 0 4rpx rgba(0, 82, 217, 0.15);
+}
+
+.card__head {
+  display: flex;
+  align-items: center;
+}
+.card__avatar {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  flex: none;
+}
+.card__head-main {
+  flex: 1;
+  margin-left: 16rpx;
+  min-width: 0;
+}
+.card__name-row {
+  display: flex;
+  align-items: center;
+}
+.card__name {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1d2129;
+}
+.card__badge {
+  margin-left: 8rpx;
+  width: 28rpx;
+  height: 28rpx;
+  line-height: 28rpx;
+  text-align: center;
+  border-radius: 50%;
+  background: #0052d9;
+  color: #ffffff;
+  font-size: 18rpx;
+}
+.card__org {
+  margin-top: 4rpx;
+  font-size: 24rpx;
+  color: #86909c;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.card__time {
+  font-size: 22rpx;
+  color: #9aa4b2;
+  flex: none;
+  margin-left: 12rpx;
+}
+
+.card__review {
+  margin-top: 16rpx;
+  padding: 16rpx;
+  border-radius: 12rpx;
+  font-size: 24rpx;
+}
+.card__review--pending {
+  background: #fff7e8;
+  color: #d9890f;
+}
+.card__review--rejected {
+  background: #fdecee;
+  color: #c9353f;
+}
+.card__review-title {
+  font-weight: 600;
+}
+.card__review-reason {
+  margin-top: 6rpx;
+}
+.card__delete {
+  margin-top: 12rpx;
+  background: #e34d59;
+  color: #ffffff;
+  font-size: 22rpx;
+}
+
+.card__body {
+  margin-top: 16rpx;
+  font-size: 28rpx;
+  color: #27364a;
+  line-height: 1.6;
+}
+.card__body--clamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  overflow: hidden;
+}
+.card__more {
+  margin-top: 8rpx;
+  color: #0052d9;
+  font-size: 26rpx;
+}
+
+.card__tags {
+  margin-top: 12rpx;
+}
+.card__tag {
+  display: inline-block;
+  margin-right: 12rpx;
+  color: #5f7089;
+  font-size: 24rpx;
+}
+
+.card__event {
+  margin-top: 16rpx;
+  padding: 20rpx;
+  border-radius: 12rpx;
+  background: #f2f6ff;
+  border: 1rpx solid #d4e3fc;
+}
+.card__event-title {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #1d2129;
+}
+.card__event-meta {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #86909c;
+}
+.card__event-go {
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  color: #0052d9;
+}
+
+.card__foot {
+  margin-top: 20rpx;
+  display: flex;
+  justify-content: flex-end;
+}
+.card__like {
+  display: flex;
+  align-items: center;
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  background: #f0f2f5;
+}
+.card__like--on {
+  background: #fdecee;
+}
+.card__like-icon {
+  font-size: 30rpx;
+  color: #86909c;
+}
+.card__like--on .card__like-icon {
+  color: #e34d59;
+}
+.card__like-count {
+  margin-left: 8rpx;
+  font-size: 26rpx;
+  color: #4b5565;
+}

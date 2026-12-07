@@ -1,0 +1,11 @@
+{
+  "appid": "wx00482a5956d70b34",
+  "projectname": "p2268-voyage-log-feed",
+  "compileType": "miniprogram",
+  "libVersion": "3.6.4",
+  "setting": {
+    "es6": true,
+    "minified": false,
+    "urlCheck": false
+  }
+}

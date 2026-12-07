@@ -1,0 +1,37 @@
+.grid {
+  margin-top: 16rpx;
+  display: grid;
+  gap: 8rpx;
+}
+
+/* two columns for 2-4 images */
+.grid--cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.grid--cols-2 .grid__cell {
+  width: 100%;
+  height: 220rpx;
+}
+
+/* three columns for 5-9 images, square cover-cropped cells */
+.grid--cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.grid--cols-3 .grid__cell {
+  width: 100%;
+  height: 150rpx;
+}
+
+/* one image keeps its natural aspect ratio (inline style), capped at 2/3 of
+   the screen width by max-width: 66.6vw from the WXML */
+.grid--single {
+  grid-template-columns: none;
+}
+.grid--single .grid__cell {
+  height: auto;
+}
+
+.grid__cell {
+  border-radius: 8rpx;
+  background: #eef1f5;
+}

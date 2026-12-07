@@ -1,0 +1,97 @@
+.feed-page {
+  min-height: 100vh;
+  background: #f6f7f8;
+  padding-bottom: 260rpx; /* clear the stacked floating entries */
+}
+
+/* ---- tag filter ---- */
+.tag-bar {
+  white-space: nowrap;
+  padding: 16rpx 24rpx;
+  background: #ffffff;
+}
+.tag-chip {
+  display: inline-block;
+  margin-right: 16rpx;
+  padding: 8rpx 24rpx;
+  border-radius: 999rpx;
+  background: #f0f2f5;
+  color: #4b5565;
+  font-size: 26rpx;
+}
+.tag-chip--active {
+  background: #0052d9;
+  color: #ffffff;
+}
+
+/* ---- list states ---- */
+.feed-loading {
+  text-align: center;
+  color: #9aa4b2;
+  font-size: 24rpx;
+  padding: 24rpx 0 8rpx;
+}
+
+/* ---- unauthenticated empty state ---- */
+.auth-empty {
+  padding: 200rpx 48rpx 0;
+  text-align: center;
+}
+.auth-empty__title {
+  font-size: 34rpx;
+  color: #1d2129;
+  font-weight: 600;
+}
+.auth-empty__sub {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #86909c;
+}
+.auth-empty__btn {
+  margin-top: 48rpx;
+  width: 320rpx;
+  background: #0052d9;
+  color: #ffffff;
+  border-radius: 12rpx;
+  font-size: 30rpx;
+}
+
+/* ---- floating entries (positions are inline styles from core/layout) ---- */
+.fab {
+  position: fixed;
+  z-index: 10;
+  border-radius: 20rpx;
+  background: #0052d9;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 24rpx rgba(0, 82, 217, 0.35);
+}
+.fab__plus {
+  font-size: 44rpx;
+  line-height: 1;
+}
+.fab__label {
+  font-size: 22rpx;
+  margin-top: 4rpx;
+}
+
+.concierge {
+  position: fixed;
+  z-index: 9;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0052d9;
+  border: 2rpx solid #0052d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6rpx 18rpx rgba(0, 0, 0, 0.12);
+}
+.concierge__text {
+  font-size: 20rpx;
+  text-align: center;
+  padding: 0 8rpx;
+}

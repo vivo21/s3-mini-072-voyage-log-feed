@@ -1,0 +1,49 @@
+<view class="card {{post.highlight ? 'card--highlight' : ''}}">
+  <!-- header -->
+  <view class="card__head">
+    <image class="card__avatar" src="/assets/avatar.png" mode="aspectFill" />
+    <view class="card__head-main">
+      <view class="card__name-row">
+        <text class="card__name">{{post.nickname}}</text>
+        <text wx:if="{{post.verified}}" class="card__badge">✓</text>
+      </view>
+      <view class="card__org">{{post.company}} · {{post.position}}</view>
+    </view>
+    <view class="card__time">{{post.time_text}}</view>
+  </view>
+
+  <!-- Mine tab: review states -->
+  <view wx:if="{{tab === 'mine' && post.review_status === 'pending_review'}}" class="card__review card__review--pending">Under review</view>
+  <view wx:if="{{tab === 'mine' && post.review_status === 'rejected'}}" class="card__review card__review--rejected">
+    <view class="card__review-title">Rejected</view>
+    <view class="card__review-reason">{{post.review_reason}}</view>
+    <button class="card__delete" size="mini" bindtap="onDeleteTap">Delete</button>
+  </view>
+
+  <!-- body text: clamp to 6 lines, Full text to expand -->
+  <view class="card__body {{expanded ? '' : 'card__body--clamp'}}">{{post.body}}</view>
+  <view wx:if="{{isLong}}" class="card__more" bindtap="onToggleFullText">{{expanded ? 'Collapse' : 'Full text'}}</view>
+
+  <!-- tag chips -->
+  <view class="card__tags">
+    <text wx:for="{{post.tags}}" wx:key="*this" class="card__tag">#{{item}}</text>
+  </view>
+
+  <!-- image grid -->
+  <image-grid wx:if="{{post.images.length}}" images="{{post.images}}" />
+
+  <!-- associated event mini-card -->
+  <view wx:if="{{post.event}}" class="card__event" bindtap="onEventTap">
+    <view class="card__event-title">{{post.event.title}}</view>
+    <view class="card__event-meta">{{post.event.date}} · {{post.event.location}}</view>
+    <view class="card__event-go">Event details ›</view>
+  </view>
+
+  <!-- like -->
+  <view class="card__foot">
+    <view class="card__like {{post.liked ? 'card__like--on' : ''}}" bindtap="onLikeTap">
+      <text class="card__like-icon">{{post.liked ? '♥' : '♡'}}</text>
+      <text class="card__like-count">{{post.count}}</text>
+    </view>
+  </view>
+</view>

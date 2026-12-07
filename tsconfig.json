@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "outDir": "."
+  },
+  "files": [
+    "globals.d.ts",
+    "app.ts",
+    "core/types.ts",
+    "core/time-input.ts",
+    "core/layout.ts",
+    "core/relative-time.ts",
+    "core/tag-config.ts",
+    "core/mock-data.ts",
+    "core/like-manager.ts",
+    "core/grid-rule.ts",
+    "core/pin.ts",
+    "services/feed-store.ts",
+    "services/feed-api.ts",
+    "pages/log/feed/index.ts",
+    "pages/log/publish/index.ts",
+    "pages/event/detail/index.ts",
+    "components/feed-card/feed-card.ts",
+    "components/image-grid/image-grid.ts"
+  ]
+}

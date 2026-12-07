@@ -1,0 +1,12 @@
+<view class="grid {{gridClass}}" wx:if="{{images.length}}">
+  <image
+    wx:for="{{images}}"
+    wx:key="url"
+    class="grid__cell"
+    src="{{item.url}}"
+    mode="aspectFill"
+    data-index="{{index}}"
+    bindtap="onCellTap"
+    style="{{gridClass === 'grid--single' ? 'width: ' + item.w + 'px; max-width: 66.6vw; aspect-ratio: ' + item.w + ' / ' + item.h + ';' : ''}}"
+  />
+</view>

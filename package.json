@@ -1,0 +1,17 @@
+{
+  "name": "p2268-voyage-log-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "S3-MINI-072 Voyage Log Feed page (native mini program + TypeScript)",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test \"tests/*.test.js\""
+  },
+  "dependencies": {
+    "tdesign-miniprogram": "1.18.0",
+    "tslib": "^2.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

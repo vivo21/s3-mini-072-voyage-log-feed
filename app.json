@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/log/feed/index",
+    "pages/log/publish/index",
+    "pages/event/detail/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "Voyage Log",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundTextStyle": "light"
+  }
+}

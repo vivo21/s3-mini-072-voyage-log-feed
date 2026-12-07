@@ -1,0 +1,89 @@
+[
+  {
+    "file": "01-card-0img.png",
+    "bytes": 37664,
+    "sha256": "5df0627ba0e08b94a52e5c32c30f8b52f2da6fe175513261296d88f067b0fd3b",
+    "caption": "AC1 card type 0 images: header, clamped body, tags, like; no grid block"
+  },
+  {
+    "file": "02-card-1img.png",
+    "bytes": 38715,
+    "sha256": "ec930a745a94e394a1d1cc152a2eb4242c57ea6be6f192d721f8891371322ed8",
+    "caption": "AC1 card type 1 image: original aspect ratio (800x500), capped at 2/3 width"
+  },
+  {
+    "file": "03-card-4img.png",
+    "bytes": 38895,
+    "sha256": "9a168a4b67f60f8b6206b1be399963fa204e330ead143e136525b8a9ca39780d",
+    "caption": "AC1 card type 4 images: two-column grid, cover-cropped cells"
+  },
+  {
+    "file": "04-card-9img.png",
+    "bytes": 40642,
+    "sha256": "8fffdcdc889ddbd6a5159466beb68fce23dc77c8e689269ce180c6eae61ee458",
+    "caption": "AC1 card type 9 images: three-column square grid"
+  },
+  {
+    "file": "05-fulltext-collapsed.png",
+    "bytes": 37664,
+    "sha256": "5df0627ba0e08b94a52e5c32c30f8b52f2da6fe175513261296d88f067b0fd3b",
+    "caption": "body clamped to 6 lines with Full text control (scope: collapsed beyond 6 lines)",
+    "tap_expect": [
+      {
+        "selector": "#card-0 >> .card__more",
+        "text": "Full text"
+      }
+    ]
+  },
+  {
+    "file": "06-fulltext-expanded.png",
+    "bytes": 44145,
+    "sha256": "1ea68b95d2d72395a880144c1dffa7fe0d67169c983cbb13d0304a6579f5bbfd",
+    "caption": "after tapping Full text: clamp removed, control flips to Collapse",
+    "taps": [
+      "#card-0 >> .card__more"
+    ],
+    "tap_expect": [
+      {
+        "selector": "#card-0 >> .card__more",
+        "text": "Collapse"
+      }
+    ]
+  },
+  {
+    "file": "07-event-card.png",
+    "bytes": 41909,
+    "sha256": "769e1503c15aabd2db90b5b37e3b7a060b1efc1bf0ad03eddb0c73920f038d87",
+    "caption": "associated event mini-card (title / date / venue / Event details entry); also the ultra-wide 1600x400 single image"
+  },
+  {
+    "file": "08-mine-review.png",
+    "bytes": 60910,
+    "sha256": "8e0c7544adba613985ac66828716df09e5fc46f70966c0abe10a83115dd9e278",
+    "caption": "Mine tab: under-review badge on pending post; rejected post shows reason and Delete button (scope: Mine states)"
+  },
+  {
+    "file": "09-tag-filter.png",
+    "bytes": 57580,
+    "sha256": "334f8bc29afd059c39cf4fd4685355eaa9fc5d0b7b91ad01bead5475bfcf2f23",
+    "caption": "horizontal tag filter: Site Visit chip active, list carries only tagged posts (scope: All + 6 preset tags)"
+  },
+  {
+    "file": "10-pin-postid.png",
+    "bytes": 57516,
+    "sha256": "303b21cdd609dd43a5bb14d34b596e1db2078fd2e18ddf0f122f0a0068187da7",
+    "caption": "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top with highlight outline"
+  },
+  {
+    "file": "11-default-feed.png",
+    "bytes": 58038,
+    "sha256": "5048c1ca6af1072c672d530ba8fd596275863892de51ee20f0c4e1dd2cfcb1e2",
+    "caption": "AC5 default view at 388x844: publish FAB stacked above the concierge entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)"
+  },
+  {
+    "file": "12-unauthorized.png",
+    "bytes": 18693,
+    "sha256": "ae6d9b5f6fbcc559b14f55bcc18ca23bcd85baf33439165c60aecf5bb63602f8",
+    "caption": "unauthenticated visitor sees guided authorisation empty state (scope: unauthenticated empty state)"
+  }
+]

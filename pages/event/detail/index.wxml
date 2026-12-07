@@ -1,0 +1,4 @@
+<view class="stub">
+  <view class="stub__title">Event detail</view>
+  <view class="stub__note">event_id = {{eventId}} — event content is served by the events module; this stub verifies the feed card tap path.</view>
+</view>

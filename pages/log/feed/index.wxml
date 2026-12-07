@@ -1,0 +1,61 @@
+<view class="feed-page">
+  <!-- unauthenticated guided empty state -->
+  <view wx:if="{{!authorized}}" class="auth-empty">
+    <view class="auth-empty__title">Sign in to see member voyage logs</view>
+    <view class="auth-empty__sub">Authorise once; the feed reloads right away.</view>
+    <button class="auth-empty__btn" bindtap="onAuthorize">Authorise</button>
+  </view>
+
+  <block wx:else>
+    <!-- All / Mine tabs -->
+    <t-tabs value="{{tab}}" bind:change="onTabChange">
+      <t-tab-panel value="all" label="All"></t-tab-panel>
+      <t-tab-panel value="mine" label="Mine"></t-tab-panel>
+    </t-tabs>
+
+    <!-- horizontal tag filter: All + 6 preset tags -->
+    <scroll-view class="tag-bar" scroll-x enable-flex>
+      <view
+        wx:for="{{tagChips}}"
+        wx:key="value"
+        class="tag-chip {{tag === item.value ? 'tag-chip--active' : ''}}"
+        data-tag="{{item.value}}"
+        bindtap="onTagTap"
+      >{{item.label}}</view>
+    </scroll-view>
+
+    <!-- feed cards -->
+    <feed-card
+      wx:for="{{feedList}}"
+      wx:key="id"
+      id="card-{{index}}"
+      post="{{item}}"
+      tab="{{tab}}"
+      bind:like="onLike"
+      bind:deletepost="onDeletePost"
+      bind:eventtap="onEventTap"
+    />
+
+    <view wx:if="{{loading}}" class="feed-loading">Loading…</view>
+    <view wx:elif="{{!hasMore && feedList.length}}" class="feed-loading">End of feed</view>
+  </block>
+
+  <!-- floating publish button, position bound from core/layout (AC5) -->
+  <view
+    class="fab"
+    style="bottom: {{fabBottom}}rpx; right: {{fabRight}}rpx; width: {{fabW}}rpx; height: {{fabH}}rpx;"
+    bindtap="onPublish"
+  >
+    <text class="fab__plus">+</text>
+    <text class="fab__label">Post</text>
+  </view>
+
+  <!-- concierge (butler) floating entry, below the FAB -->
+  <view
+    class="concierge"
+    style="bottom: {{conBottom}}rpx; right: {{conRight}}rpx; width: {{conSize}}rpx; height: {{conSize}}rpx;"
+    bindtap="onConcierge"
+  >
+    <text class="concierge__text">Concierge</text>
+  </view>
+</view>
