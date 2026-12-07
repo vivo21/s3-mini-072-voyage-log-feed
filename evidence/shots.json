@@ -217,29 +217,35 @@
     "data": {
       "feedList": [
         {
-          "id": "post-01",
+          "id": "post-10",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
-          "author_id": "staff-02",
-          "nickname": "Member 1",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
-          "verified": false,
-          "created_at": 1796635320000,
-          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "author_id": "staff-04",
+          "nickname": "Member 10",
+          "company": "Demo Co. 1",
+          "position": "CEO",
+          "verified": true,
+          "created_at": 1795773300000,
+          "body": "Voyage log sample #10. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
           "tags": [
-            "site_visit"
+            "recruitment"
           ],
-          "images": [],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 600,
+              "h": 900
+            }
+          ],
           "event": null,
-          "like_count": 3,
+          "like_count": 30,
           "liked_by_me": false,
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "38 minutes ago",
+          "time_text": "2026-11-27",
           "liked": false,
-          "count": 3,
+          "count": 30,
           "highlight": false
         }
       ]
@@ -251,36 +257,42 @@
         "text": "Full text"
       }
     ],
-    "caption": "body clamped to 6 lines with Full text control (scope: collapsed beyond 6 lines)"
+    "caption": "body clamped to 6 lines with Full text control on a one-image card (scope: collapsed beyond 6 lines)"
   },
   {
     "name": "06-fulltext-expanded",
     "data": {
       "feedList": [
         {
-          "id": "post-01",
+          "id": "post-10",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
-          "author_id": "staff-02",
-          "nickname": "Member 1",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
-          "verified": false,
-          "created_at": 1796635320000,
-          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "author_id": "staff-04",
+          "nickname": "Member 10",
+          "company": "Demo Co. 1",
+          "position": "CEO",
+          "verified": true,
+          "created_at": 1795773300000,
+          "body": "Voyage log sample #10. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
           "tags": [
-            "site_visit"
+            "recruitment"
           ],
-          "images": [],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 600,
+              "h": 900
+            }
+          ],
           "event": null,
-          "like_count": 3,
+          "like_count": 30,
           "liked_by_me": false,
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "38 minutes ago",
+          "time_text": "2026-11-27",
           "liked": false,
-          "count": 3,
+          "count": 30,
           "highlight": false
         }
       ]
@@ -296,7 +308,7 @@
         "text": "Collapse"
       }
     ],
-    "caption": "after tapping Full text: clamp removed, control flips to Collapse"
+    "caption": "after tapping Full text: clamp removed, control flips to Collapse (same one-image card as 05)"
   },
   {
     "name": "07-event-card",
@@ -598,7 +610,13 @@
     "name": "10-pin-postid",
     "query": "post_id=post-26",
     "wait": 900,
-    "caption": "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top with highlight outline"
+    "tap_expect": [
+      {
+        "selector": "#card-0 >> .card__name",
+        "text": "Member 26"
+      }
+    ],
+    "caption": "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top; DOM assertion on #card-0 nickname"
   },
   {
     "name": "11-default-feed",
@@ -1082,7 +1100,7 @@
       "authorized": false
     },
     "wait": 700,
-    "caption": "unauthenticated visitor sees guided authorisation empty state (scope: unauthenticated empty state)"
+    "caption": "unauthenticated visitor sees guided authorisation empty state; publish FAB and concierge are not rendered for guests (scope: unauthenticated empty state)"
   },
   {
     "name": "13-like-optimistic",
