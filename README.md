@@ -120,7 +120,7 @@ already driven by that flag.
 
 All authors/companies are fictional (`Member N`, `Demo Co. N`); no real
 personal or enterprise data; the client name appears nowhere. Images are
-generated placeholder PNGs under `assets/` (no network at runtime).
+generated sample PNGs under `assets/` (no network at runtime).
 
 ## Environment facts (as measured)
 

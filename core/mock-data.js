@@ -13,7 +13,7 @@ exports.NOW = Date.parse("2026-12-07T10:00:00Z");
 function mins(n) {
     return exports.NOW - n * 60 * 1000;
 }
-// urls point at committed local placeholder PNGs; the simulator never needs
+// urls point at committed local sample PNGs; the simulator never needs
 // network access (urlCheck false + local assets).
 function img(n, seedW, seedH) {
     const list = [];

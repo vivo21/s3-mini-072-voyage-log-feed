@@ -14,7 +14,7 @@ function mins(n: number): number {
   return NOW - n * 60 * 1000;
 }
 
-// urls point at committed local placeholder PNGs; the simulator never needs
+// urls point at committed local sample PNGs; the simulator never needs
 // network access (urlCheck false + local assets).
 export function img(n: number, seedW?: number, seedH?: number): PostImage[] {
   const list: PostImage[] = [];
