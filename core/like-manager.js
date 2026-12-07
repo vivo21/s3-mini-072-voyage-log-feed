@@ -8,6 +8,15 @@
 // State model per post: the page data holds { liked, count }; this manager
 // only emits optimistic patches through onPatch and requests through
 // api.setLike.
+//
+// Rollback point = the last state the SERVER confirmed, not "the state when
+// this window opened". The difference matters when a request is still in
+// flight while the next window is already open: the next window's optimistic
+// baseline contains the older request's unconfirmed effect, so rolling back
+// to it would resurrect a state the server never accepted (and then send
+// that wrong body). `confirmed` is only advanced by successful responses,
+// and only by the newest generation, so a late success from an older
+// request cannot overwrite a newer confirmation.
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.DEFAULT_WINDOW_MS = void 0;
 exports.createLikeManager = createLikeManager;
@@ -29,7 +38,8 @@ function createLikeManager(options) {
         let e = state.get(postId);
         if (!e) {
             e = {
-                snapshot: { liked, count },
+                confirmed: { liked, count },
+                confirmedSeq: 0,
                 current: { liked, count },
                 seq: 0,
                 inFlight: false,
@@ -54,14 +64,27 @@ function createLikeManager(options) {
         const mySeq = ++e.seq;
         const done = api.setLike(postId, want);
         Promise.resolve(done).then(function () {
-            // success: the optimistic state stands
+            // Only the newest generation may move the confirmed baseline; an
+            // older request that resolves late must not overwrite it.
+            if (mySeq > e.confirmedSeq) {
+                e.confirmed = { liked: want.liked, count: want.count };
+                e.confirmedSeq = mySeq;
+            }
         }, function () {
-            // AC2 rollback. A late failure from an older generation must not
-            // clobber a newer window's optimistic state.
+            // A newer request has already been sent: its outcome is the truth.
             if (mySeq !== e.seq)
                 return;
-            const restored = { liked: e.snapshot.liked, count: e.snapshot.count };
+            // AC2 rollback to the last server-confirmed state.
+            const restored = { liked: e.confirmed.liked, count: e.confirmed.count };
             e.current = { liked: restored.liked, count: restored.count };
+            // If the next window is still waiting, its optimistic baseline was
+            // built on the failed request; cancelling it is the only way to keep
+            // state and the eventual request body consistent.
+            if (e.inFlight) {
+                timer.clearTimeout(e.timer);
+                e.inFlight = false;
+                e.timer = null;
+            }
             onPatch(postId, restored);
             toast({ title: "Like failed, please try again", icon: "none" });
         });
@@ -72,8 +95,7 @@ function createLikeManager(options) {
         const nextLiked = !e.current.liked;
         const nextCount = nextLiked ? e.current.count + 1 : e.current.count - 1;
         if (!e.inFlight) {
-            // first tap of this window: remember rollback point, start the window
-            e.snapshot = { liked: likedNow, count: countNow };
+            // first tap of this window: start the window
             e.inFlight = true;
             e.timer = timer.setTimeout(function () {
                 flush(postId);

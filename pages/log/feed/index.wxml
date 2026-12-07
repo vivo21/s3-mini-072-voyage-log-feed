@@ -40,22 +40,29 @@
     <view wx:elif="{{!hasMore && feedList.length}}" class="feed-loading">End of feed</view>
   </block>
 
-  <!-- floating publish button, position bound from core/layout (AC5) -->
-  <view
-    class="fab"
-    style="bottom: {{fabBottom}}rpx; right: {{fabRight}}rpx; width: {{fabW}}rpx; height: {{fabH}}rpx;"
-    bindtap="onPublish"
-  >
-    <text class="fab__plus">+</text>
-    <text class="fab__label">Post</text>
-  </view>
+  <!-- floating entries: only for authorised members. A guest sees the guided
+       empty state and must not be able to reach publish or the concierge. -->
+  <block wx:if="{{authorized}}">
+    <!-- floating publish button, position bound from core/layout (AC5) -->
+    <view
+      class="fab"
+      style="bottom: {{fabBottom}}rpx; right: {{fabRight}}rpx; width: {{fabW}}rpx; height: {{fabH}}rpx;"
+      bindtap="onPublish"
+    >
+      <text class="fab__plus">+</text>
+      <text class="fab__label">Post</text>
+    </view>
 
-  <!-- concierge (butler) floating entry, below the FAB -->
-  <view
-    class="concierge"
-    style="bottom: {{conBottom}}rpx; right: {{conRight}}rpx; width: {{conSize}}rpx; height: {{conSize}}rpx;"
-    bindtap="onConcierge"
-  >
-    <text class="concierge__text">Concierge</text>
-  </view>
+    <!-- concierge (butler) floating entry, below the FAB -->
+    <view
+      class="concierge"
+      style="bottom: {{conBottom}}rpx; right: {{conRight}}rpx; width: {{conSize}}rpx; height: {{conSize}}rpx;"
+      bindtap="onConcierge"
+    >
+      <view class="concierge__text">
+        <view>Con</view>
+        <view>cierge</view>
+      </view>
+    </view>
+  </block>
 </view>

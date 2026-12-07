@@ -4,6 +4,8 @@
 // The card never mutates like state itself — it bubbles the tap up so the
 // page's LikeManager owns AC2/AC3 logic in one place.
 
+import { needsFullTextToggle } from "../../core/text-length";
+
 Component({
   properties: {
     post: { type: Object, value: null },
@@ -16,12 +18,12 @@ Component({
   },
 
   observers: {
-    post: function (post: { body?: string } | null) {
-      // 6 rendered lines ≈ 170 chars at 28rpx in the demo font metrics;
-      // the clamp itself is CSS (-webkit-line-clamp), this only decides
-      // whether the Full text control renders at all.
-      const isLong = !!(post && post.body && post.body.length > 170);
-      this.setData({ isLong: isLong });
+    // Watch the body only: a whole-post observer would also fire on like
+    // patches and collapse a card the user just expanded. The clamp itself
+    // is CSS (-webkit-line-clamp); this decides whether the control renders
+    // at all, using visual width (CJK counts double) instead of raw chars.
+    "post.body": function (body: string | undefined) {
+      this.setData({ isLong: needsFullTextToggle(body || ""), expanded: false });
     },
   },
 

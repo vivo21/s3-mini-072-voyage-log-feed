@@ -9,8 +9,11 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.FAB = exports.CONCIERGE = void 0;
 exports.verticalGap = verticalGap;
 exports.CONCIERGE = {
-    // round floating entry, bottom-right corner, below the FAB
-    size: 96,
+    // round floating entry, bottom-right corner, below the FAB.
+    // 104rpx (same width as the FAB) is the smallest circle that holds the
+    // two-line "Con / cierge" label at a legible 16rpx; the previous 96rpx
+    // circle forced 20rpx text and the word spilled outside the border.
+    size: 104,
     right: 24,
     bottom: 24,
 };

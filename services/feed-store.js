@@ -20,8 +20,11 @@ function notFound(postId) {
 function createFeedStore(initialPosts) {
     let posts = (initialPosts || mock_data_1.POSTS).slice();
     function matchTab(p, tab) {
+        // Mine = the author's own rows (approved + pending + rejected). Filtering
+        // by review_status alone would also pull in other members' pending rows
+        // if the real backend ever returns them.
         if (tab === "mine")
-            return p.author_is_me || p.review_status !== "approved";
+            return p.author_is_me;
         // All tab carries approved posts only; pending/rejected rows exist for
         // the author (Mine) but not the public feed.
         return p.review_status === "approved";

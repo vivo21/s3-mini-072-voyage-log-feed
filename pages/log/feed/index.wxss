@@ -91,7 +91,10 @@
   box-shadow: 0 6rpx 18rpx rgba(0, 0, 0, 0.12);
 }
 .concierge__text {
-  font-size: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 16rpx;
+  line-height: 1.15;
   text-align: center;
-  padding: 0 8rpx;
 }

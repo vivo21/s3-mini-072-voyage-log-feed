@@ -32,7 +32,7 @@ function byId(id) {
 const sorted = POSTS.slice().sort((a, b) => b.created_at - a.created_at);
 const page1 = sorted.slice(0, 10).map(decorate);
 const tagSite = sorted.filter((p) => p.review_status === "approved" && p.tags.indexOf("site_visit") > -1).map(decorate);
-const mineRows = sorted.filter((p) => p.author_is_me || p.review_status !== "approved").map(decorate);
+const mineRows = sorted.filter((p) => p.author_is_me).map(decorate);
 
 const shots = [
   {
@@ -61,14 +61,17 @@ const shots = [
   },
   {
     name: "05-fulltext-collapsed",
-    data: { feedList: [byId("post-01")] },
+    // post-10 (one image) instead of post-01/post-03: 01 and 03 already show
+    // those frames, and a duplicate file proves nothing extra (caught in
+    // review 12-07: 01 and 05 had identical sha256).
+    data: { feedList: [byId("post-10")] },
     wait: 700,
     tap_expect: [{ selector: "#card-0 >> .card__more", text: "Full text" }],
-    caption: "body clamped to 6 lines with Full text control (scope: collapsed beyond 6 lines)",
+    caption: "body clamped to 6 lines with Full text control on a one-image card (scope: collapsed beyond 6 lines)",
   },
   {
     name: "06-fulltext-expanded",
-    data: { feedList: [byId("post-01")] },
+    data: { feedList: [byId("post-10")] },
     wait: 700,
     // automator can't select a custom component by tag name from the page;
     // the host carries id="card-<index>" (see pages/log/feed/index.wxml), so
@@ -76,7 +79,7 @@ const shots = [
     tap: ["#card-0 >> .card__more"],
     tap_wait: 800,
     tap_expect: [{ selector: "#card-0 >> .card__more", text: "Collapse" }],
-    caption: "after tapping Full text: clamp removed, control flips to Collapse",
+    caption: "after tapping Full text: clamp removed, control flips to Collapse (same one-image card as 05)",
   },
   {
     name: "07-event-card",
@@ -100,7 +103,11 @@ const shots = [
     name: "10-pin-postid",
     query: "post_id=post-26",
     wait: 900,
-    caption: "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top with highlight outline",
+    // The assertion is what makes this shot trustworthy: without it a lost
+    // query string silently produced a plain default-feed screenshot whose
+    // caption still claimed post-26 was pinned (caught in review, 12-07).
+    tap_expect: [{ selector: "#card-0 >> .card__name", text: "Member 26" }],
+    caption: "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top; DOM assertion on #card-0 nickname",
   },
   {
     name: "11-default-feed",
@@ -112,7 +119,7 @@ const shots = [
     name: "12-unauthorized",
     data: { authorized: false },
     wait: 700,
-    caption: "unauthenticated visitor sees guided authorisation empty state (scope: unauthenticated empty state)",
+    caption: "unauthenticated visitor sees guided authorisation empty state; publish FAB and concierge are not rendered for guests (scope: unauthenticated empty state)",
   },
   // SOP 4.3 third class: interaction end-states a client would click through.
   {

@@ -134,6 +134,124 @@ test("AC2: a failed two-tap burst rolls back to the PRE-BURST state, one request
   assert.deepEqual(last, { liked: false, count: 45 });
 });
 
+test("AC2: a failure while the next window is still open cancels that window (no wrong body)", async () => {
+  // Sequence: tap A -> request A in flight -> tap B (window open, not yet
+  // sent) -> A fails. B's optimistic baseline contains A's unconfirmed
+  // effect, so sending B's body would push a state the server never had.
+  // Expected: roll back to the state before A, cancel B, exactly one request.
+  const requests = [];
+  const toasts = [];
+  const patches = [];
+  let rejectFirst = null;
+  const api = {
+    setLike(postId, payload) {
+      requests.push(payload);
+      if (requests.length === 1) {
+        return new Promise((_, rej) => {
+          rejectFirst = rej;
+        });
+      }
+      return Promise.resolve({ ok: true });
+    },
+  };
+  const timer = createFakeTimer();
+  const mgr = createLikeManager({
+    api,
+    onPatch: (p, n) => patches.push(n),
+    toast: (o) => toasts.push(o),
+    timer,
+  });
+
+  mgr.tap("post-15", false, 45); // -> liked 46
+  timer.advance(300); // request A {liked:true,count:46} in flight
+  assert.equal(requests.length, 1, "window A flushed");
+
+  mgr.tap("post-15", true, 46); // -> unlike 45, window B open
+  assert.deepEqual(mgr.getState("post-15"), { liked: false, count: 45 });
+
+  rejectFirst(new Error("timeout"));
+  await settle();
+
+  assert.deepEqual(mgr.getState("post-15"), { liked: false, count: 45 }, "rolled back to pre-A state");
+  assert.equal(toasts.length, 1, "one failure toast");
+  assert.deepEqual(patches[patches.length - 1], { liked: false, count: 45 }, "rollback patch emitted");
+
+  timer.advance(600); // B's timer must be gone
+  assert.equal(requests.length, 1, "cancelled window B sent no request");
+  assert.equal(timer.pendingCount(), 0, "no timer left behind");
+});
+
+test("AC2: after a successful request, a later failure rolls back to that confirmed state", async () => {
+  const requests = [];
+  let rejectSecond = null;
+  const api = {
+    setLike(postId, payload) {
+      requests.push(payload);
+      if (requests.length === 2) {
+        return new Promise((_, rej) => {
+          rejectSecond = rej;
+        });
+      }
+      return Promise.resolve({ ok: true });
+    },
+  };
+  const timer = createFakeTimer();
+  const mgr = createLikeManager({ api, timer });
+
+  mgr.tap("post-15", false, 0); // -> liked 1
+  timer.advance(300); // request 1 resolves, server now has {true,1}
+  await settle();
+
+  mgr.tap("post-15", true, 1); // -> unlike 0
+  timer.advance(300); // request 2 {false,0} in flight
+  rejectSecond(new Error("offline"));
+  await settle();
+
+  assert.deepEqual(mgr.getState("post-15"), { liked: true, count: 1 }, "rollback to the confirmed state, not to zero");
+});
+
+test("AC2: a late success from an older request cannot overwrite a newer confirmation", async () => {
+  // A resolves after B; `confirmed` must stay at B's body. Proven by making
+  // a third request fail and checking what it rolls back to.
+  const requests = [];
+  let resolveA = null;
+  let rejectThird = null;
+  const api = {
+    setLike(postId, payload) {
+      requests.push(payload);
+      if (requests.length === 1) {
+        return new Promise((res) => {
+          resolveA = res;
+        });
+      }
+      if (requests.length === 3) {
+        return new Promise((_, rej) => {
+          rejectThird = rej;
+        });
+      }
+      return Promise.resolve({ ok: true });
+    },
+  };
+  const timer = createFakeTimer();
+  const mgr = createLikeManager({ api, timer });
+
+  mgr.tap("post-15", false, 0); // A -> liked 1
+  timer.advance(300); // A in flight
+  mgr.tap("post-15", true, 1); // B -> unlike 0
+  timer.advance(300); // B resolves first: confirmed = {false,0}
+  await settle();
+
+  resolveA({ ok: true }); // A resolves late
+  await settle();
+
+  mgr.tap("post-15", false, 0); // C -> liked 1
+  timer.advance(300);
+  rejectThird(new Error("offline"));
+  await settle();
+
+  assert.deepEqual(mgr.getState("post-15"), { liked: false, count: 0 }, "rollback target is B, not the late A");
+});
+
 test("AC2: late failure from an older request cannot roll back a newer state", async () => {
   const patches = [];
   let first = null;

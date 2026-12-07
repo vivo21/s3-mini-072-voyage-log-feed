@@ -13,6 +13,7 @@ declare const wx: {
     title: string;
     content: string;
     confirmText?: string;
+    cancelText?: string;
     confirmColor?: string;
     success?: (res: { confirm: boolean; cancel: boolean }) => void;
   }): void;

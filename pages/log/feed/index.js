@@ -189,6 +189,7 @@ Page({
             title: "Delete post",
             content: "Remove this rejected post?",
             confirmText: "Delete",
+            cancelText: "Cancel",
             confirmColor: "#e34d59",
             success: function (res) {
                 if (!res.confirm)
