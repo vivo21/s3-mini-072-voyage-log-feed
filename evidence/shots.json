@@ -1083,5 +1083,166 @@
     },
     "wait": 700,
     "caption": "unauthenticated visitor sees guided authorisation empty state (scope: unauthenticated empty state)"
+  },
+  {
+    "name": "13-like-optimistic",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-01",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-02",
+          "nickname": "Member 1",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": false,
+          "created_at": 1796635320000,
+          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 3,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "38 minutes ago",
+          "liked": false,
+          "count": 3,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "tap": [
+      "#card-0 >> .card__like"
+    ],
+    "tap_wait": 500,
+    "tap_expect": [
+      {
+        "selector": "#card-0 >> .card__like-count",
+        "text": "4"
+      }
+    ],
+    "caption": "like optimistic update: tap flips to ♥ and count 3→4 immediately (mock setLike resolves); rollback path is unit-tested (AC2)"
+  },
+  {
+    "name": "14-delete-confirm",
+    "data": {
+      "tab": "mine",
+      "feedList": [
+        {
+          "id": "post-06",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-07",
+          "nickname": "Member 6",
+          "company": "Demo Co. 2",
+          "position": "Marketing Lead",
+          "verified": true,
+          "created_at": 1796624220000,
+          "body": "Voyage log sample #6. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "industry_exchange"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 18,
+          "liked_by_me": false,
+          "review_status": "pending_review",
+          "review_reason": null,
+          "author_is_me": true,
+          "time_text": "3 hours ago",
+          "liked": false,
+          "count": 18,
+          "highlight": false
+        },
+        {
+          "id": "post-07",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-01",
+          "nickname": "Member 7",
+          "company": "Demo Co. 3",
+          "position": "Ops Manager",
+          "verified": false,
+          "created_at": 1796622000000,
+          "body": "Voyage log sample #7. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "site_visit"
+          ],
+          "images": [],
+          "event": null,
+          "like_count": 21,
+          "liked_by_me": false,
+          "review_status": "rejected",
+          "review_reason": "Image rights unclear, please re-upload with a licensed photo.",
+          "author_is_me": true,
+          "time_text": "4 hours ago",
+          "liked": false,
+          "count": 21,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "tap": [
+      "#card-1 >> .card__delete"
+    ],
+    "tap_wait": 800,
+    "caption": "Mine tab rejected post: Delete raises the secondary confirmation dialog (wx.showModal) before DELETE hits the API"
+  },
+  {
+    "name": "15-event-detail-nav",
+    "data": {
+      "feedList": [
+        {
+          "id": "post-05",
+          "org_id": "org-demo-001",
+          "site_id": "site-demo-01",
+          "author_id": "staff-06",
+          "nickname": "Member 5",
+          "company": "Demo Co. 1",
+          "position": "CEO",
+          "verified": false,
+          "created_at": 1796376000000,
+          "body": "Voyage log sample #5. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "tags": [
+            "industry_exchange"
+          ],
+          "images": [
+            {
+              "url": "/assets/shot-1.png",
+              "w": 1600,
+              "h": 400
+            }
+          ],
+          "event": {
+            "event_id": "evt-101",
+            "title": "December Member Open Day",
+            "date": "2026-12-18",
+            "location": "Hall A"
+          },
+          "like_count": 15,
+          "liked_by_me": false,
+          "review_status": "approved",
+          "review_reason": null,
+          "author_is_me": false,
+          "time_text": "3 days ago",
+          "liked": false,
+          "count": 15,
+          "highlight": false
+        }
+      ]
+    },
+    "wait": 700,
+    "tap": [
+      "#card-0 >> .card__event"
+    ],
+    "tap_wait": 900,
+    "caption": "event mini-card tap navigates to pages/event/detail with event_id (stub page from the ticket's interface-stub convention)"
   }
 ]

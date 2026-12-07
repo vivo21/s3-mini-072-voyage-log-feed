@@ -114,6 +114,32 @@ const shots = [
     wait: 700,
     caption: "unauthenticated visitor sees guided authorisation empty state (scope: unauthenticated empty state)",
   },
+  // SOP 4.3 third class: interaction end-states a client would click through.
+  {
+    name: "13-like-optimistic",
+    data: { feedList: [byId("post-01")] },
+    wait: 700,
+    tap: ["#card-0 >> .card__like"],
+    tap_wait: 500,
+    tap_expect: [{ selector: "#card-0 >> .card__like-count", text: "4" }],
+    caption: "like optimistic update: tap flips to ♥ and count 3→4 immediately (mock setLike resolves); rollback path is unit-tested (AC2)",
+  },
+  {
+    name: "14-delete-confirm",
+    data: { tab: "mine", feedList: [byId("post-06"), byId("post-07")] },
+    wait: 700,
+    tap: ["#card-1 >> .card__delete"],
+    tap_wait: 800,
+    caption: "Mine tab rejected post: Delete raises the secondary confirmation dialog (wx.showModal) before DELETE hits the API",
+  },
+  {
+    name: "15-event-detail-nav",
+    data: { feedList: [byId("post-05")] },
+    wait: 700,
+    tap: ["#card-0 >> .card__event"],
+    tap_wait: 900,
+    caption: "event mini-card tap navigates to pages/event/detail with event_id (stub page from the ticket's interface-stub convention)",
+  },
 ];
 
 const out = path.join(__dirname, "..", "evidence", "shots.json");

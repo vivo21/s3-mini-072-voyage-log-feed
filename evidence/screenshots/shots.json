@@ -1,32 +1,32 @@
 [
   {
     "file": "01-card-0img.png",
-    "bytes": 37664,
-    "sha256": "5df0627ba0e08b94a52e5c32c30f8b52f2da6fe175513261296d88f067b0fd3b",
+    "bytes": 37610,
+    "sha256": "75f3c0eae974c8d24d94c4e4de7f5e6de24175f4c063632e7af80955a86db3fa",
     "caption": "AC1 card type 0 images: header, clamped body, tags, like; no grid block"
   },
   {
     "file": "02-card-1img.png",
-    "bytes": 38715,
-    "sha256": "ec930a745a94e394a1d1cc152a2eb4242c57ea6be6f192d721f8891371322ed8",
+    "bytes": 38660,
+    "sha256": "b46bf5a7178830417efd1b490a2de795284c40f57182c423b9438653f5ea8358",
     "caption": "AC1 card type 1 image: original aspect ratio (800x500), capped at 2/3 width"
   },
   {
     "file": "03-card-4img.png",
-    "bytes": 38895,
-    "sha256": "9a168a4b67f60f8b6206b1be399963fa204e330ead143e136525b8a9ca39780d",
+    "bytes": 38837,
+    "sha256": "3fbb74014d8e48cb391681d3e38458702f885cbe8d4292eea957d2fda13ef040",
     "caption": "AC1 card type 4 images: two-column grid, cover-cropped cells"
   },
   {
     "file": "04-card-9img.png",
-    "bytes": 40642,
-    "sha256": "8fffdcdc889ddbd6a5159466beb68fce23dc77c8e689269ce180c6eae61ee458",
+    "bytes": 40585,
+    "sha256": "d7c743ae0e90092eac33dfb901b265f4717231b9cc7ae34243aa059664cc5316",
     "caption": "AC1 card type 9 images: three-column square grid"
   },
   {
     "file": "05-fulltext-collapsed.png",
-    "bytes": 37664,
-    "sha256": "5df0627ba0e08b94a52e5c32c30f8b52f2da6fe175513261296d88f067b0fd3b",
+    "bytes": 37610,
+    "sha256": "75f3c0eae974c8d24d94c4e4de7f5e6de24175f4c063632e7af80955a86db3fa",
     "caption": "body clamped to 6 lines with Full text control (scope: collapsed beyond 6 lines)",
     "tap_expect": [
       {
@@ -37,8 +37,8 @@
   },
   {
     "file": "06-fulltext-expanded.png",
-    "bytes": 44145,
-    "sha256": "1ea68b95d2d72395a880144c1dffa7fe0d67169c983cbb13d0304a6579f5bbfd",
+    "bytes": 44100,
+    "sha256": "16dfc3757cd0324a04397fcfc5180156cebd9071d4fa2f05d9c384a5e9bca3c6",
     "caption": "after tapping Full text: clamp removed, control flips to Collapse",
     "taps": [
       "#card-0 >> .card__more"
@@ -52,38 +52,71 @@
   },
   {
     "file": "07-event-card.png",
-    "bytes": 41909,
-    "sha256": "769e1503c15aabd2db90b5b37e3b7a060b1efc1bf0ad03eddb0c73920f038d87",
+    "bytes": 41852,
+    "sha256": "72084c518f8741cb4efa0345b0fc88be82eaf6cfd6c153efe697cf91edb918a5",
     "caption": "associated event mini-card (title / date / venue / Event details entry); also the ultra-wide 1600x400 single image"
   },
   {
     "file": "08-mine-review.png",
-    "bytes": 60910,
-    "sha256": "8e0c7544adba613985ac66828716df09e5fc46f70966c0abe10a83115dd9e278",
+    "bytes": 60854,
+    "sha256": "7c9fddb94f110f365ad561583ac2e741e31c12a95f4a6a87fefcc0267fdfe401",
     "caption": "Mine tab: under-review badge on pending post; rejected post shows reason and Delete button (scope: Mine states)"
   },
   {
     "file": "09-tag-filter.png",
-    "bytes": 57580,
-    "sha256": "334f8bc29afd059c39cf4fd4685355eaa9fc5d0b7b91ad01bead5475bfcf2f23",
+    "bytes": 57552,
+    "sha256": "3090fad7354880646627ce5ce2a8620320eede8806f3c1a9ac06517696d141f4",
     "caption": "horizontal tag filter: Site Visit chip active, list carries only tagged posts (scope: All + 6 preset tags)"
   },
   {
     "file": "10-pin-postid.png",
-    "bytes": 57516,
-    "sha256": "303b21cdd609dd43a5bb14d34b596e1db2078fd2e18ddf0f122f0a0068187da7",
+    "bytes": 57443,
+    "sha256": "fec5ef4d1dc8db63695f04c07833fff725aa7cff76696e3f3c57b39c20f2d468",
     "caption": "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top with highlight outline"
   },
   {
     "file": "11-default-feed.png",
-    "bytes": 58038,
-    "sha256": "5048c1ca6af1072c672d530ba8fd596275863892de51ee20f0c4e1dd2cfcb1e2",
+    "bytes": 57979,
+    "sha256": "db785588ea426c6a038c72f265f007465705fec48b481dfdf353f238c575bc29",
     "caption": "AC5 default view at 388x844: publish FAB stacked above the concierge entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)"
   },
   {
     "file": "12-unauthorized.png",
-    "bytes": 18693,
-    "sha256": "ae6d9b5f6fbcc559b14f55bcc18ca23bcd85baf33439165c60aecf5bb63602f8",
+    "bytes": 18625,
+    "sha256": "927e32401e011267396dd71500103a17b7b4d3985acd5c0bed7c95b19f6d09e6",
     "caption": "unauthenticated visitor sees guided authorisation empty state (scope: unauthenticated empty state)"
+  },
+  {
+    "file": "13-like-optimistic.png",
+    "bytes": 37567,
+    "sha256": "7e16172a1dc648c6b82e2dafd3c0528f123cb37cb7d248bfb72b2f94a7d20c37",
+    "caption": "like optimistic update: tap flips to ♥ and count 3→4 immediately (mock setLike resolves); rollback path is unit-tested (AC2)",
+    "taps": [
+      "#card-0 >> .card__like"
+    ],
+    "tap_expect": [
+      {
+        "selector": "#card-0 >> .card__like-count",
+        "text": "4"
+      }
+    ]
+  },
+  {
+    "file": "14-delete-confirm.png",
+    "bytes": 49709,
+    "sha256": "ee39f26d0a73bdcb874c30a1f3a1bec7b9a3d0e41cffc20b9991dc42bf6afe41",
+    "caption": "Mine tab rejected post: Delete raises the secondary confirmation dialog (wx.showModal) before DELETE hits the API",
+    "taps": [
+      "#card-1 >> .card__delete"
+    ]
+  },
+  {
+    "file": "15-event-detail-nav.png",
+    "bytes": 13315,
+    "sha256": "ff30d3d74ea33eb6614fcccaf6540c321a58cdc5cf4b7ba297e66b6996e89283",
+    "caption": "event mini-card tap navigates to pages/event/detail with event_id (stub page from the ticket's interface-stub convention)",
+    "taps": [
+      "#card-0 >> .card__event"
+    ]
   }
 ]

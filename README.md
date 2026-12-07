@@ -59,11 +59,12 @@ node ../../toolbox/wx-miniprogram-page/scripts/wxshot.cjs \
      --shots evidence/shots.json --out evidence/screenshots
 ```
 
-Requires WeChat DevTools with the automation port (`cli auto`). Twelve
+Requires WeChat DevTools with the automation port (`cli auto`). Fifteen
 screenshots; `evidence/screenshots/shots.json` records file, bytes, real
-sha256 and a caption per shot. Shots 05/06 additionally assert the DOM text
-after tapping (`tap_expect`: `Full text` → `Collapse`), so the expansion
-screenshot carries machine-checked proof the toggle really fired.
+sha256 and a caption per shot. Shots 05/06/13 additionally assert DOM text
+after tapping (`tap_expect`: `Full text` → `Collapse`, like count `3` →
+`4`), so interaction screenshots carry machine-checked proof the state
+really changed.
 
 ## What is where
 
