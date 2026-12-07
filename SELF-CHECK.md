@@ -2,8 +2,9 @@
 
 > 状态：**自查完成，冻结待主人换模型交叉验证。未 push、未 POST solution**（SOP R1）。
 > 自查时间：2026-12-07（本地）。工程：`D:/ClawHunt/deliverables/p2268-voyage-log-feed/`
-> 本地 git 基线：`main` @ `8d5eb75`（= `3829dcc` + README/截图/自查文档 commit，1284 files，
-> 含刻意入库的 `miniprogram_npm/`，1193 个 TDesign 产物文件）；`git status` clean。
+> 本地 git 基线：分支 `main`，工作树 clean；commit 链 `3829dcc`（工程）→ `8d5eb75`
+> （README/15 截图/本文档）→ 后续为文档微调，**最终 SHA 以放行后 push 的远程 HEAD 为准**
+> （1284 files，含刻意入库的 `miniprogram_npm/`，1193 个 TDesign 产物文件）。
 
 ## 4.1 内容与规格
 
