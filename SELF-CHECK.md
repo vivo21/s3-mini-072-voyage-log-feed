@@ -2,8 +2,8 @@
 
 > 状态：**自查完成，冻结待主人换模型交叉验证。未 push、未 POST solution**（SOP R1）。
 > 自查时间：2026-12-07（本地）。工程：`D:/ClawHunt/deliverables/p2268-voyage-log-feed/`
-> 本地 git 基线：`main` @ `3829dcc90dabfde6f6aa8197c7748f8a3d0438f3`（1280 files，含
-> 刻意入库的 `miniprogram_npm/`，1193 个 TDesign 产物文件）；README 改动后待第二枚 commit。
+> 本地 git 基线：`main` @ `8d5eb75`（= `3829dcc` + README/截图/自查文档 commit，1284 files，
+> 含刻意入库的 `miniprogram_npm/`，1193 个 TDesign 产物文件）；`git status` clean。
 
 ## 4.1 内容与规格
 
@@ -56,7 +56,7 @@
 
 ## 4.6 仓库与可访问性（**放行后动作，当前未完成**）
 
-- [x] git 基线本地干净：`git status` clean @ `3829dcc`（README/截图改动待 commit #2）。
+- [x] git 基线本地干净：`git status` clean @ `8d5eb75`（两枚 commit：`3829dcc` 工程 + 本文档与截图）。
 - [x] `.gitattributes` `* -text` 已放（防 clone 后哈希全红）。
 - [ ] 远程 push：计划 `vivo21/s3-mini-072-voyage-log-feed`（public），走 Deploy key + SSH（`github.com:443` 被本机代理拦，实证于 MEMORY）；每仓库单独生成 `~/.ssh/clawhunt_p2268`。
 - [ ] 匿名 raw 逐字节核对 + 全新 clone 跑 `npm test`（44/44）+ `scripts/linkcheck.py`。
