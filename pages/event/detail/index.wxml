@@ -1,4 +1,4 @@
 <view class="stub">
-  <view class="stub__title">Event detail</view>
-  <view class="stub__note">event_id = {{eventId}} — event content is served by the events module; this stub verifies the feed card tap path.</view>
+  <view class="stub__title">活动详情</view>
+  <view class="stub__note">event_id = {{eventId}} — 活动内容由活动模块提供，本页只用于验证动态卡片的跳转路径。</view>
 </view>

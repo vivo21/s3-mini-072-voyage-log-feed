@@ -5,7 +5,7 @@
     "pages/event/detail/index"
   ],
   "window": {
-    "navigationBarTitleText": "Voyage Log",
+    "navigationBarTitleText": "航海日志",
     "navigationBarBackgroundColor": "#ffffff",
     "navigationBarTextStyle": "black",
     "backgroundTextStyle": "light"

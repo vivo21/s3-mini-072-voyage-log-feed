@@ -37,17 +37,18 @@ function post(fields: Partial<Post>): Post {
       org_id: "org-demo-001",
       site_id: "site-demo-01",
       author_id: "staff-" + String((seq % 7) + 1).padStart(2, "0"),
-      nickname: "Member " + seq,
-      company: "Demo Co. " + ((seq % 5) + 1),
-      position: ["CEO", "Marketing Lead", "Ops Manager", "Founder", "BD Rep"][seq % 5],
+      // 中文示意数据，虚构：昵称「会员N」、企业「示例企业N」，不对应任何真实主体
+      nickname: "会员" + seq,
+      company: "示例企业" + ((seq % 5) + 1),
+      position: ["总经理", "市场总监", "运营经理", "创始人", "商务代表"][seq % 5],
       verified: seq % 2 === 0,
       created_at: mins(seq * 37 + 1),
       body:
-        "Voyage log sample #" + seq + ". " +
-        "Visited the member space this week and exchanged notes on resource matching between member enterprises. " +
-        "This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: " +
-        "industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap " +
-        "will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+        "航海日志示例 #" + seq + "。" +
+        "本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。" +
+        "这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。" +
+        "如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。" +
+        "末尾再补一句，把渲染行数稳定地推过六行。",
       tags: [PRESET_TAGS[seq % 6].value],
       images: [],
       event: null,
@@ -74,13 +75,13 @@ export const POSTS: Post[] = [
     images: img(1, 1600, 400),
     tags: ["industry_exchange"],
     created_at: mins(3 * 24 * 60 + 40),
-    event: { event_id: "evt-101", title: "December Member Open Day", date: "2026-12-18", location: "Hall A" },
+    event: { event_id: "evt-101", title: "十二月会员开放日", date: "2026-12-18", location: "A 厅" },
   }),
   post({ images: img(0), review_status: "pending_review", author_is_me: true }),
   post({
     images: img(0),
     review_status: "rejected",
-    review_reason: "Image rights unclear, please re-upload with a licensed photo.",
+    review_reason: "图片版权不明，请换用有授权的照片后重新提交。",
     author_is_me: true,
   }),
   post({ images: img(4), tags: ["site_visit"] }),
@@ -101,7 +102,7 @@ export const POSTS: Post[] = [
   post({
     images: img(4),
     tags: ["recruitment"],
-    event: { event_id: "evt-202", title: "HR Roundtable: Hiring in Q1", date: "2026-12-22", location: "Room 3" },
+    event: { event_id: "evt-202", title: "人力圆桌：一季度招聘", date: "2026-12-22", location: "3 号会议室" },
   }),
   post({ images: img(9), tags: ["event_recap"] }),
   post({ images: img(0), tags: ["industry_exchange"] }),

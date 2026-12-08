@@ -4,6 +4,6 @@
 // proves the navigation works and says what the real page will do.
 Page({
     data: {
-        note: "Publishing lives in ticket pages/log/publish (S3-MINI-073). This stub keeps the FAB navigation real.",
+        note: "发布流程属于工单 S3-MINI-073，不在本单范围；本页只保留 FAB 的跳转，保证入口真实可点。",
     },
 });

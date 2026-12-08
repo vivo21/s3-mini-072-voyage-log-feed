@@ -59,9 +59,18 @@ test("created_at spans minutes, days and more-than-7-days buckets", () => {
   assert.ok(buckets.minutes > 0 && buckets.days > 0 && buckets.date > 0, JSON.stringify(buckets));
 });
 
-test("all sample data is fictional: Demo companies, Member nicknames", () => {
+test("all sample data is fictional: 示例企业 / 会员 nicknames", () => {
   for (const p of POSTS) {
-    assert.match(p.nickname, /^Member \d+$/, "fictional nickname");
-    assert.match(p.company, /^Demo Co\. \d+$/, "fictional company");
+    assert.match(p.nickname, /^会员\d+$/, "fictional nickname");
+    assert.match(p.company, /^示例企业\d+$/, "fictional company");
+  }
+});
+
+test("every body is long enough to exercise the 6-line fold (Chinese copy)", () => {
+  // The clamp control only renders when the body exceeds CLAMP_UNITS, so the
+  // dataset itself must stay above it or screenshots 05/06 prove nothing.
+  const { visualLength, CLAMP_UNITS } = require("../core/text-length");
+  for (const p of POSTS) {
+    assert.ok(visualLength(p.body) > CLAMP_UNITS, p.id + " body too short: " + visualLength(p.body));
   }
 });

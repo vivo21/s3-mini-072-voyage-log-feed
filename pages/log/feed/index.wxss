@@ -94,7 +94,9 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-size: 16rpx;
+  /* 中文「管家」两字是横排，104rpx 圆内单行 24rpx 才看得清；英文那版是
+     竖排两行 "Con / cierge"，同一圈里只能到 16rpx。几何未动，只调字号。 */
+  font-size: 24rpx;
   line-height: 1.15;
   text-align: center;
 }

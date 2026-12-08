@@ -13,20 +13,20 @@
   </view>
 
   <!-- Mine tab: review states -->
-  <view wx:if="{{tab === 'mine' && post.review_status === 'pending_review'}}" class="card__review card__review--pending">Under review</view>
+  <view wx:if="{{tab === 'mine' && post.review_status === 'pending_review'}}" class="card__review card__review--pending">审核中</view>
   <view wx:if="{{tab === 'mine' && post.review_status === 'rejected'}}" class="card__review card__review--rejected">
-    <view class="card__review-title">Rejected</view>
+    <view class="card__review-title">未通过</view>
     <view class="card__review-reason">{{post.review_reason}}</view>
-    <button class="card__delete" size="mini" bindtap="onDeleteTap">Delete</button>
+    <button class="card__delete" size="mini" bindtap="onDeleteTap">删除</button>
   </view>
 
-  <!-- body text: clamp to 6 lines, Full text to expand -->
+  <!-- body text: clamp to 6 lines, 全文 to expand -->
   <view class="card__body {{expanded ? '' : 'card__body--clamp'}}">{{post.body}}</view>
-  <view wx:if="{{isLong}}" class="card__more" bindtap="onToggleFullText">{{expanded ? 'Collapse' : 'Full text'}}</view>
+  <view wx:if="{{isLong}}" class="card__more" bindtap="onToggleFullText">{{expanded ? '收起' : '全文'}}</view>
 
-  <!-- tag chips -->
+  <!-- tag chips (Chinese labels; the tag value itself stays a latin code) -->
   <view class="card__tags">
-    <text wx:for="{{post.tags}}" wx:key="*this" class="card__tag">#{{item}}</text>
+    <text wx:for="{{post.tag_labels}}" wx:key="*this" class="card__tag">#{{item}}</text>
   </view>
 
   <!-- image grid -->
@@ -36,7 +36,7 @@
   <view wx:if="{{post.event}}" class="card__event" bindtap="onEventTap">
     <view class="card__event-title">{{post.event.title}}</view>
     <view class="card__event-meta">{{post.event.date}} · {{post.event.location}}</view>
-    <view class="card__event-go">Event details ›</view>
+    <view class="card__event-go">活动详情 ›</view>
   </view>
 
   <!-- like -->

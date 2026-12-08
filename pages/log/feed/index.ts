@@ -8,7 +8,7 @@
 // decision lives in core/grid-rule and components/image-grid.
 
 import { formatRelativeTime } from "../../../core/relative-time";
-import { ALL_TAG, PRESET_TAGS } from "../../../core/tag-config";
+import { ALL_TAG, PRESET_TAGS, tagLabels } from "../../../core/tag-config";
 import { pinToFront, HIGHLIGHT_MS } from "../../../core/pin";
 import { createLikeManager } from "../../../core/like-manager";
 import { CONCIERGE, FAB } from "../../../core/layout";
@@ -63,7 +63,8 @@ Page({
     }
   },
 
-  // one pass over server items adds time_text / liked / count / highlight
+  // one pass over server items adds time_text / liked / count / highlight and
+  // the Chinese tag chips
   decorate(this: PageInstance, items: Post[]): PostViewModel[] {
     const now = Date.now();
     return items.map(function (p) {
@@ -72,6 +73,7 @@ Page({
         liked: p.liked_by_me,
         count: p.like_count,
         highlight: !!p.highlight,
+        tag_labels: tagLabels(p.tags),
       });
     });
   },
@@ -91,7 +93,7 @@ Page({
       })
       .catch(function () {
         self.setData({ loading: false });
-        wx.showToast({ title: "Feed load failed", icon: "none" });
+        wx.showToast({ title: "动态加载失败", icon: "none" });
       });
   },
 
@@ -111,7 +113,7 @@ Page({
       })
       .catch(function () {
         self.setData({ loading: false });
-        wx.showToast({ title: "Feed load failed", icon: "none" });
+        wx.showToast({ title: "动态加载失败", icon: "none" });
       });
   },
 
@@ -141,7 +143,7 @@ Page({
       })
       .catch(function () {
         self.setData({ loading: false });
-        wx.showToast({ title: "Post unavailable", icon: "none" });
+        wx.showToast({ title: "该动态暂时无法查看", icon: "none" });
         self.loadFirstPage();
       });
   },
@@ -169,7 +171,7 @@ Page({
         self.loadFirstPage();
       },
       fail: function () {
-        wx.showToast({ title: "Sign-in failed", icon: "none" });
+        wx.showToast({ title: "登录失败", icon: "none" });
       },
     });
   },
@@ -196,10 +198,10 @@ Page({
     const postId = e.detail.post_id;
     const self = this;
     wx.showModal({
-      title: "Delete post",
-      content: "Remove this rejected post?",
-      confirmText: "Delete",
-      cancelText: "Cancel",
+      title: "删除动态",
+      content: "确定删除这条未通过的动态吗？",
+      confirmText: "删除",
+      cancelText: "取消",
       confirmColor: "#e34d59",
       success: function (res) {
         if (!res.confirm) return;
@@ -211,10 +213,10 @@ Page({
                 return p.id !== postId;
               }),
             });
-            wx.showToast({ title: "Deleted", icon: "success" });
+            wx.showToast({ title: "已删除", icon: "success" });
           })
           .catch(function () {
-            wx.showToast({ title: "Delete failed", icon: "none" });
+            wx.showToast({ title: "删除失败", icon: "none" });
           });
       },
     });

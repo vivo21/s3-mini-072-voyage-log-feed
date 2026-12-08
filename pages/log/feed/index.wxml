@@ -1,19 +1,19 @@
 <view class="feed-page">
   <!-- unauthenticated guided empty state -->
   <view wx:if="{{!authorized}}" class="auth-empty">
-    <view class="auth-empty__title">Sign in to see member voyage logs</view>
-    <view class="auth-empty__sub">Authorise once; the feed reloads right away.</view>
-    <button class="auth-empty__btn" bindtap="onAuthorize">Authorise</button>
+    <view class="auth-empty__title">登录后查看会员航海日志</view>
+    <view class="auth-empty__sub">完成一次授权即可，信息流会立即刷新。</view>
+    <button class="auth-empty__btn" bindtap="onAuthorize">立即登录</button>
   </view>
 
   <block wx:else>
-    <!-- All / Mine tabs -->
+    <!-- 全部 / 我的 tabs -->
     <t-tabs value="{{tab}}" bind:change="onTabChange">
-      <t-tab-panel value="all" label="All"></t-tab-panel>
-      <t-tab-panel value="mine" label="Mine"></t-tab-panel>
+      <t-tab-panel value="all" label="全部"></t-tab-panel>
+      <t-tab-panel value="mine" label="我的"></t-tab-panel>
     </t-tabs>
 
-    <!-- horizontal tag filter: All + 6 preset tags -->
+    <!-- horizontal tag filter: 全部 + 6 preset tags -->
     <scroll-view class="tag-bar" scroll-x enable-flex>
       <view
         wx:for="{{tagChips}}"
@@ -36,8 +36,8 @@
       bind:eventtap="onEventTap"
     />
 
-    <view wx:if="{{loading}}" class="feed-loading">Loading…</view>
-    <view wx:elif="{{!hasMore && feedList.length}}" class="feed-loading">End of feed</view>
+    <view wx:if="{{loading}}" class="feed-loading">加载中…</view>
+    <view wx:elif="{{!hasMore && feedList.length}}" class="feed-loading">没有更多了</view>
   </block>
 
   <!-- floating entries: only for authorised members. A guest sees the guided
@@ -50,7 +50,7 @@
       bindtap="onPublish"
     >
       <text class="fab__plus">+</text>
-      <text class="fab__label">Post</text>
+      <text class="fab__label">发布</text>
     </view>
 
     <!-- concierge (butler) floating entry, below the FAB -->
@@ -59,10 +59,7 @@
       style="bottom: {{conBottom}}rpx; right: {{conRight}}rpx; width: {{conSize}}rpx; height: {{conSize}}rpx;"
       bindtap="onConcierge"
     >
-      <view class="concierge__text">
-        <view>Con</view>
-        <view>cierge</view>
-      </view>
+      <view class="concierge__text">管家</view>
     </view>
   </block>
 </view>

@@ -11,8 +11,9 @@ exports.verticalGap = verticalGap;
 exports.CONCIERGE = {
     // round floating entry, bottom-right corner, below the FAB.
     // 104rpx (same width as the FAB) is the smallest circle that holds the
-    // two-line "Con / cierge" label at a legible 16rpx; the previous 96rpx
-    // circle forced 20rpx text and the word spilled outside the border.
+    // "管家" label at a legible size; the geometry is unchanged from the
+    // pre-Chinese revision (only the label's font-size moved, see index.wxss),
+    // so AC5's gap arithmetic below is untouched.
     size: 104,
     right: 24,
     bottom: 24,

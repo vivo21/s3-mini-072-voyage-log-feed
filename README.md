@@ -1,4 +1,4 @@
-【Ticket 2268 · S3-MINI-072 Voyage Log Feed Page】delivering / 2026-12-07
+【Ticket 2268 · S3-MINI-072 Voyage Log Feed Page】delivering / 2026-12-08 (rework round 1)
 
 # Voyage Log Feed — `pages/log/feed` (WeChat Mini Program)
 
@@ -32,7 +32,7 @@ npm install          # dev dependency: typescript only (build-time)
 npm test             # = tsc -p tsconfig.json && node --test "tests/*.test.js"
 ```
 
-53 tests, node:test against the compiled CommonJS output — no jest, no
+58 tests, node:test against the compiled CommonJS output — no jest, no
 jsdom, no miniprogram-simulate; core logic (like manager, pinning, grid
 rule, relative time, layout, mock dataset, store, fold threshold) is plain
 TS modules with no `wx` calls, so unit tests need no simulator.
@@ -63,8 +63,8 @@ Requires WeChat DevTools with the automation port (`cli auto`). Fifteen
 screenshots; `evidence/screenshots/shots.json` records file, bytes, real
 sha256 and a caption per shot. Four shots also carry DOM assertions
 (`tap_expect`, recorded with `tap_expect_ok`): 05/06 assert the fold control
-flips `Full text` → `Collapse`, 13 asserts the like count `3` → `4`, and 10
-asserts the deep-linked card's nickname is `Member 26` — a lost
+flips `全文` → `收起`, 13 asserts the like count `3` → `4`, and 10
+asserts the deep-linked card's nickname is `会员26` — a lost
 `?post_id=` query now fails the run instead of silently producing a
 default-feed screenshot.
 
@@ -73,19 +73,19 @@ default-feed screenshot.
 | Path | Role |
 |---|---|
 | `pages/log/feed/` | the feed page: tabs, tag filter, pagination, deep-link pinning, floating entries |
-| `components/feed-card/` | one card: header, clamped body + Full text, tags, review states, like |
+| `components/feed-card/` | one card: header, clamped body + 全文/收起, tags, review states, like |
 | `components/image-grid/` | image grid: 1-image original-ratio / 2–4 two-col / 5–9 three-col, `wx.previewImage` on tap |
 | `core/like-manager.ts` | optimistic like: 300 ms coalescing window, rollback, toast, generation guard |
 | `core/pin.ts` | deep-link pin-to-front + 2 s highlight |
 | `core/grid-rule.ts` | the 0/1/2–4/5–9 column rule (pure) |
-| `core/relative-time.ts` | just now / N min / N hour / N day, date past 7 days |
+| `core/relative-time.ts` | 刚刚 / N 分钟前 / N 小时前 / N 天前, date past 7 days |
 | `core/text-length.ts` | fold threshold: visual width (CJK double, newline = one line), 300 units ≈ 6 lines |
 | `core/layout.ts` | single source of FAB and concierge geometry (AC5) |
-| `core/tag-config.ts` | All + the six preset tags |
-| `core/mock-data.ts` | 31 fictional posts: 0×8, 1×8, 4×8, 9×7 images; pending/rejected samples; all three time buckets |
+| `core/tag-config.ts` | 全部 + the six preset tags; `value` = latin `?tag=` code, `label` = Chinese copy |
+| `core/mock-data.ts` | 31 Chinese fictional posts: 0×8, 1×8, 4×8, 9×7 images; pending/rejected samples; all three time buckets |
 | `services/feed-store.ts` | in-memory store behind the endpoint shapes (paging, tab/tag filters, like persistence, delete 404) |
 | `services/feed-api.ts` | the ONLY module the page imports for server access — the swap-in point below |
-| `tests/` | 9 files, 53 tests; each filename names the AC it guards |
+| `tests/` | 10 files, 58 tests; each filename names the AC it guards |
 | `scripts/mutcheck.cjs` | defect injection harness (SOP 4.4) |
 | `evidence/` | shots.json manifest + 15 screenshots (all sha256-distinct) |
 
@@ -96,7 +96,7 @@ default-feed screenshot.
 | 1. four card types (0/1/4/9 images) | `core/grid-rule.ts`, `components/image-grid/` | `image-grid.test.js`, `mock-dataset.test.js` | `01`–`04` |
 | 2. like failure rolls back state and count | `core/like-manager.ts` (snapshot before window, restore on reject, toast) | `like-rollback.test.js` (rejecting setLike stub via `transportOverrides`) | — (AC names the test) |
 | 3. three taps in 300 ms → one request | `core/like-manager.ts` (fixed window from first tap, request body = final state) | `like-coalesce.test.js` | — |
-| 4. `?post_id=` opens with that post on top | `core/pin.ts`, `loadPinned` in the page (single-post endpoint even when the post is off page 1) | `deep-link.test.js` (post-26 is older than page 1) | `10-pin-postid.png` (DOM-asserted: `#card-0` nickname = `Member 26`) |
+| 4. `?post_id=` opens with that post on top | `core/pin.ts`, `loadPinned` in the page (single-post endpoint even when the post is off page 1) | `deep-link.test.js` (post-26 is older than page 1) | `10-pin-postid.png` (DOM-asserted: `#card-0` nickname = `会员26`) |
 | 5. publish FAB and concierge entry do not overlap | `core/layout.ts` (FAB bottom = concierge bottom + size + 16 rpx) | `layout.test.js` (gap ≥ 16, M8 mutant) | `11-default-feed.png` |
 
 ## Integration points (mock → real backend)
@@ -118,7 +118,7 @@ already driven by that flag.
 
 ## Data hygiene
 
-All authors/companies are fictional (`Member N`, `Demo Co. N`); no real
+All authors/companies are fictional (`会员N`, `示例企业N`) and the sample copy is Chinese, matching the member-facing UI; no real
 personal or enterprise data; the client name appears nowhere. Images are
 generated sample PNGs under `assets/` (no network at runtime).
 
@@ -128,8 +128,8 @@ generated sample PNGs under `assets/` (no network at runtime).
   `node .../typescript/bin/tsc -p tsconfig.json`), tdesign-miniprogram 1.18.0.
 - WeChat DevTools 2.02.2611301, base library 3.6.4, test AppID
   `wx00482a5956d70b34`.
-- Test run on 2026-12-07 (after review fixes): 53/53 pass; `mutcheck.cjs`:
-  8/8 killed; 15/15 screenshots with 4/4 DOM assertions.
+- Test run on 2026-12-08 (after the Chinese-copy rework): 58/58 pass;
+  `mutcheck.cjs`: 8/8 killed; 15/15 screenshots with 4/4 DOM assertions.
 
 ## Review round (2026-12-07)
 
@@ -140,7 +140,7 @@ An independent audit found and this revision fixes:
    0.1 mean). Root cause: repeated `reLaunch` to the same path reuses the
    page instance and skips `onLoad`, so the query string never arrived; the
    shot had no assertion to catch it. Fixed in `wxshot.cjs` (reset via a
-   different page before a query shot) and pinned by the `Member 26`
+   different page before a query shot) and pinned by the `会员26`
    assertion.
 2. **Shots 01 and 05 were byte-identical** (same sha256). 05/06 now use
    post-10 (one image), a frame no other shot occupies.
@@ -159,4 +159,26 @@ An independent audit found and this revision fixes:
    counts CJK as double width and newlines as a full line.
 8. **`tap_expect` failures were logged but not persisted** — they now land
    in the manifest (`tap_expect_ok`) and fail the run.
+
+## Rework round 1 (2026-12-08): the copy is Chinese now
+
+The client rejected round 1 on one point: every string the ticket names in
+its scope paragraph was shipped in English, on a member-facing Chinese mini
+program. No behaviour changed — the grid rule, the like coalescing/rollback,
+the deep-link pin, the 6-line fold threshold and the floating-entry geometry
+are byte-identical, and the same 8 mutants die.
+
+| # | Rejected item (ticket copy) | What changed |
+|---|---|---|
+| 1 | 相对时间 刚刚 / N 分钟前 / N 小时前 (blocker) | `core/relative-time.ts` returns `刚刚` / `N 分钟前` / `N 小时前` / `N 天前`; past 7 days still a date. `tests/relative-time.test.js` asserts the Chinese strings, plus a sweep test that fails if latin copy ever returns |
+| 2 | 正文 6 行折叠, 点「全文」 | `feed-card.wxml` control reads `全文` / `收起` |
+| 3 | 审核中角标, 未通过原因 + 删除 | card reads `审核中` / `未通过` / `删除`; the `wx.showModal` confirm (title/content/confirm/cancel) and all toasts are Chinese too |
+| 4 | 全部 + 6 个预设标签 | `core/tag-config.ts` labels: 全部 / 行业交流 / 企业走访 / 政策速递 / 会员动态 / 招聘 / 活动回顾. `value` stays the latin `?tag=` code; `tagLabel()`/`tagLabels()` map it for the card chips, so `#site_visit` no longer leaks onto the card as English |
+| 5 | 未认证空态, FAB, 页面标题 | 登录后查看会员航海日志 / 完成一次授权即可，信息流会立即刷新 / 立即登录; FAB `发布`; title `航海日志` (page json + app json) |
+| extra | the rest of the chrome | tabs 全部 / 我的, 加载中… / 没有更多了, 活动详情 ›, concierge 管家, stub pages 发布动态 / 活动详情. Mock sample content is Chinese too (会员N / 示例企业N / Chinese bodies, reasons, event titles); the 31 posts, the 0/1/4/9 image distribution and every field keep their shape |
+
+Tests: 58/58 (was 53; +1 latin-sweep, +1 "every mock body clears the fold
+threshold", +3 in `tests/tag-config.test.js`). `mutcheck.cjs`: 8/8.
+Screenshots: all 15 re-shot against the Chinese UI, same DOM assertions.
+
 

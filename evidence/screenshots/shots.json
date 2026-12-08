@@ -1,38 +1,38 @@
 [
   {
     "file": "01-card-0img.png",
-    "bytes": 37812,
-    "sha256": "c22ec8b8dc596686c5db070c6628427cab62a4a3907e4e968f2006bcfc3e15a6",
+    "bytes": 51375,
+    "sha256": "66c90fa6411bf66be9370be7953879d2ada547bb343fadb920d74f989dc2b610",
     "caption": "AC1 card type 0 images: header, clamped body, tags, like; no grid block"
   },
   {
     "file": "02-card-1img.png",
-    "bytes": 38867,
-    "sha256": "8279e168d5e96d9d23567c31e8218129ef9cf8af5b16a6744f61d1672b847f8e",
+    "bytes": 52405,
+    "sha256": "2188946b8c300e9b31a52d597cbcd59e87d3e0a4afc0101e33117f41a7925a36",
     "caption": "AC1 card type 1 image: original aspect ratio (800x500), capped at 2/3 width"
   },
   {
     "file": "03-card-4img.png",
-    "bytes": 38984,
-    "sha256": "c67a2b2c66df167c212721443cdeb95897c3a18549df194b52c40c7e1a6dc2d6",
+    "bytes": 52752,
+    "sha256": "ed1dd5c94bcaa282d87e3c972324acd562157c784e010bfd951674987141050c",
     "caption": "AC1 card type 4 images: two-column grid, cover-cropped cells"
   },
   {
     "file": "04-card-9img.png",
-    "bytes": 40696,
-    "sha256": "9f6c9cd1e42dc4cbaac7b46361c50741947083f5d7df401c3dd7c1fdd8bda646",
+    "bytes": 54509,
+    "sha256": "c6767ae022d682766b57726aa91395c4c0286e08ef36a6f12e69bccb07e13620",
     "caption": "AC1 card type 9 images: three-column square grid"
   },
   {
     "file": "05-fulltext-collapsed.png",
-    "bytes": 36498,
-    "sha256": "65c9cc77b319345a986fe446f32d7a33565c03831640730067621119f6c327c1",
-    "caption": "body clamped to 6 lines with Full text control on a one-image card (scope: collapsed beyond 6 lines)",
+    "bytes": 50822,
+    "sha256": "a7e31c006e410df6a8202235a468de54cef9f746a8f163aeed3b6503c59fd2ae",
+    "caption": "body clamped to 6 lines, fold control reads 全文, on a one-image card (scope: collapsed beyond 6 lines)",
     "tap_expect": [
       {
         "selector": "#card-0 >> .card__more",
-        "expected": "Full text",
-        "got": "Full text",
+        "expected": "全文",
+        "got": "全文",
         "ok": true
       }
     ],
@@ -40,17 +40,17 @@
   },
   {
     "file": "06-fulltext-expanded.png",
-    "bytes": 42800,
-    "sha256": "9ba980d25f0fea2816876f96637a53a34d25960cec1d36fbee77adada866a9db",
-    "caption": "after tapping Full text: clamp removed, control flips to Collapse (same one-image card as 05)",
+    "bytes": 66783,
+    "sha256": "2b5cc75f0785aa2ca40af9f7477e64a957cfcf7ebb9592ef4ba82a6df080cce0",
+    "caption": "after tapping 全文: clamp removed, control flips to 收起 (same one-image card as 05)",
     "taps": [
       "#card-0 >> .card__more"
     ],
     "tap_expect": [
       {
         "selector": "#card-0 >> .card__more",
-        "expected": "Collapse",
-        "got": "Collapse",
+        "expected": "收起",
+        "got": "收起",
         "ok": true
       }
     ],
@@ -58,32 +58,32 @@
   },
   {
     "file": "07-event-card.png",
-    "bytes": 42084,
-    "sha256": "111603c8b13170f0a1d7f323cf034b1f8b675b56b69f9dca2d3821b798125f39",
+    "bytes": 54751,
+    "sha256": "50e949307254492cc278eb1be1dd6395d027c8a8ccb299774e10eb50072eac25",
     "caption": "associated event mini-card (title / date / venue / Event details entry); also the ultra-wide 1600x400 single image"
   },
   {
     "file": "08-mine-review.png",
-    "bytes": 60435,
-    "sha256": "b6b1c03785368bd6260ffd4b20f42e7b7408fe73aab5e449ce4c8c87bcd28ae0",
-    "caption": "Mine tab: under-review badge on pending post; rejected post shows reason and Delete button (scope: Mine states)"
+    "bytes": 86118,
+    "sha256": "a231f02569ab6117447893484f7d44be0120d9d770c74beeb0b56b9b64a240e0",
+    "caption": "Mine tab: 审核中 badge on the pending post; the rejected post shows its reason and the 删除 button (scope: Mine states)"
   },
   {
     "file": "09-tag-filter.png",
-    "bytes": 57603,
-    "sha256": "5b952acf781008c7da99fd1edaccbfd28f961d0cea8112ecf782cc86afe977b5",
-    "caption": "horizontal tag filter: Site Visit chip active, list carries only tagged posts (scope: All + 6 preset tags)"
+    "bytes": 83607,
+    "sha256": "07e1b275e506d1f72589052567c18ab47da78b53409355a18e070982ea96bd1b",
+    "caption": "horizontal tag filter: 企业走访 chip active, list carries only tagged posts (scope: 全部 + 6 preset tags)"
   },
   {
     "file": "10-pin-postid.png",
-    "bytes": 54716,
-    "sha256": "61da2a915eea6b1c55de36a9e62ce0fcfc7bc66cba30c2501c67983416cd39e7",
+    "bytes": 76929,
+    "sha256": "f118b5093962aa55094d03b6111e19ed40e564de20f56aa8c9aa64917d54de1c",
     "caption": "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top; DOM assertion on #card-0 nickname",
     "tap_expect": [
       {
         "selector": "#card-0 >> .card__name",
-        "expected": "Member 26",
-        "got": "Member 26",
+        "expected": "会员26",
+        "got": "会员26",
         "ok": true
       }
     ],
@@ -91,20 +91,20 @@
   },
   {
     "file": "11-default-feed.png",
-    "bytes": 58074,
-    "sha256": "0c9cb51ec9b8e7998f19b7fbfaa97fac68141f0130d95ed1012a9b625de919c9",
-    "caption": "AC5 default view at 388x844: publish FAB stacked above the concierge entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)"
+    "bytes": 83629,
+    "sha256": "52c5bc6c30671bb333dc2f1f9dc2deeb27884fbda8aa14f2e49af96fe4de15bb",
+    "caption": "AC5 default view at 388x844: 发布 FAB stacked above the 管家 entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)"
   },
   {
     "file": "12-unauthorized.png",
-    "bytes": 14133,
-    "sha256": "baf4d44edae49d58ae2cbdeba6e6b7ddedf14342c4dbcf1c182edfd6b59fae8d",
+    "bytes": 14994,
+    "sha256": "b415c23a18d5c7cf68700bba207bdf935fc7d594bb566b306c677caa6c488f2e",
     "caption": "unauthenticated visitor sees guided authorisation empty state; publish FAB and concierge are not rendered for guests (scope: unauthenticated empty state)"
   },
   {
     "file": "13-like-optimistic.png",
-    "bytes": 37729,
-    "sha256": "c3b256e6d42579d8fc4f577ffc6731b394776a75bb5215314bd556220e5b4920",
+    "bytes": 51301,
+    "sha256": "c494db85ec25b59489715f6713e7a81eb3a0021e71855a5a73f6dbfa4026bf10",
     "caption": "like optimistic update: tap flips to ♥ and count 3→4 immediately (mock setLike resolves); rollback path is unit-tested (AC2)",
     "taps": [
       "#card-0 >> .card__like"
@@ -121,17 +121,17 @@
   },
   {
     "file": "14-delete-confirm.png",
-    "bytes": 49602,
-    "sha256": "81600beee8cb384e76b76107898790d7a87a0fe3bb24e4bf348f6eab3bbe42e0",
-    "caption": "Mine tab rejected post: Delete raises the secondary confirmation dialog (wx.showModal) before DELETE hits the API",
+    "bytes": 63202,
+    "sha256": "8e485dbcd7189f86167a15dd29c3ddf14ed39155654ecef6cf1f33b480db058a",
+    "caption": "Mine tab rejected post: 删除 raises the Chinese confirmation dialog (wx.showModal) before DELETE hits the API",
     "taps": [
       "#card-1 >> .card__delete"
     ]
   },
   {
     "file": "15-event-detail-nav.png",
-    "bytes": 13302,
-    "sha256": "4e737eabb264cb3c621ace0fd5e79ab0b48e03546652292504e8818b27baa946",
+    "bytes": 15367,
+    "sha256": "260a01000a6a5c29a9369938eb5b8c8345dff0773e7a34101969a999be8a37c3",
     "caption": "event mini-card tap navigates to pages/event/detail with event_id (stub page from the ticket's interface-stub convention)",
     "taps": [
       "#card-0 >> .card__event"

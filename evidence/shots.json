@@ -8,12 +8,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-02",
-          "nickname": "Member 1",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员1",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": false,
           "created_at": 1796635320000,
-          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #1。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -24,10 +24,13 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "38 minutes ago",
+          "time_text": "38 分钟前",
           "liked": false,
           "count": 3,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         }
       ]
     },
@@ -43,12 +46,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-03",
-          "nickname": "Member 2",
-          "company": "Demo Co. 3",
-          "position": "Ops Manager",
+          "nickname": "会员2",
+          "company": "示例企业3",
+          "position": "运营经理",
           "verified": true,
           "created_at": 1796633100000,
-          "body": "Voyage log sample #2. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #2。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "policy_briefing"
           ],
@@ -65,10 +68,13 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "1 hours ago",
+          "time_text": "1 小时前",
           "liked": false,
           "count": 6,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "政策速递"
+          ]
         }
       ]
     },
@@ -84,12 +90,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-04",
-          "nickname": "Member 3",
-          "company": "Demo Co. 4",
-          "position": "Founder",
+          "nickname": "会员3",
+          "company": "示例企业4",
+          "position": "创始人",
           "verified": false,
           "created_at": 1796630880000,
-          "body": "Voyage log sample #3. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #3。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "member_news"
           ],
@@ -121,10 +127,13 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "1 hours ago",
+          "time_text": "1 小时前",
           "liked": false,
           "count": 9,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "会员动态"
+          ]
         }
       ]
     },
@@ -140,12 +149,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-05",
-          "nickname": "Member 4",
-          "company": "Demo Co. 5",
-          "position": "BD Rep",
+          "nickname": "会员4",
+          "company": "示例企业5",
+          "position": "商务代表",
           "verified": true,
           "created_at": 1796628660000,
-          "body": "Voyage log sample #4. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #4。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "recruitment"
           ],
@@ -202,10 +211,13 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "2 hours ago",
+          "time_text": "2 小时前",
           "liked": false,
           "count": 12,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "招聘"
+          ]
         }
       ]
     },
@@ -221,12 +233,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-04",
-          "nickname": "Member 10",
-          "company": "Demo Co. 1",
-          "position": "CEO",
+          "nickname": "会员10",
+          "company": "示例企业1",
+          "position": "总经理",
           "verified": true,
           "created_at": 1795773300000,
-          "body": "Voyage log sample #10. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #10。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "recruitment"
           ],
@@ -246,7 +258,10 @@
           "time_text": "2026-11-27",
           "liked": false,
           "count": 30,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "招聘"
+          ]
         }
       ]
     },
@@ -254,10 +269,10 @@
     "tap_expect": [
       {
         "selector": "#card-0 >> .card__more",
-        "text": "Full text"
+        "text": "全文"
       }
     ],
-    "caption": "body clamped to 6 lines with Full text control on a one-image card (scope: collapsed beyond 6 lines)"
+    "caption": "body clamped to 6 lines, fold control reads 全文, on a one-image card (scope: collapsed beyond 6 lines)"
   },
   {
     "name": "06-fulltext-expanded",
@@ -268,12 +283,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-04",
-          "nickname": "Member 10",
-          "company": "Demo Co. 1",
-          "position": "CEO",
+          "nickname": "会员10",
+          "company": "示例企业1",
+          "position": "总经理",
           "verified": true,
           "created_at": 1795773300000,
-          "body": "Voyage log sample #10. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #10。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "recruitment"
           ],
@@ -293,7 +308,10 @@
           "time_text": "2026-11-27",
           "liked": false,
           "count": 30,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "招聘"
+          ]
         }
       ]
     },
@@ -305,10 +323,10 @@
     "tap_expect": [
       {
         "selector": "#card-0 >> .card__more",
-        "text": "Collapse"
+        "text": "收起"
       }
     ],
-    "caption": "after tapping Full text: clamp removed, control flips to Collapse (same one-image card as 05)"
+    "caption": "after tapping 全文: clamp removed, control flips to 收起 (same one-image card as 05)"
   },
   {
     "name": "07-event-card",
@@ -319,12 +337,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-06",
-          "nickname": "Member 5",
-          "company": "Demo Co. 1",
-          "position": "CEO",
+          "nickname": "会员5",
+          "company": "示例企业1",
+          "position": "总经理",
           "verified": false,
           "created_at": 1796376000000,
-          "body": "Voyage log sample #5. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #5。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "industry_exchange"
           ],
@@ -337,19 +355,22 @@
           ],
           "event": {
             "event_id": "evt-101",
-            "title": "December Member Open Day",
+            "title": "十二月会员开放日",
             "date": "2026-12-18",
-            "location": "Hall A"
+            "location": "A 厅"
           },
           "like_count": 15,
           "liked_by_me": false,
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "3 days ago",
+          "time_text": "3 天前",
           "liked": false,
           "count": 15,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "行业交流"
+          ]
         }
       ]
     },
@@ -366,12 +387,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-07",
-          "nickname": "Member 6",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员6",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": true,
           "created_at": 1796624220000,
-          "body": "Voyage log sample #6. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #6。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "industry_exchange"
           ],
@@ -382,22 +403,25 @@
           "review_status": "pending_review",
           "review_reason": null,
           "author_is_me": true,
-          "time_text": "3 hours ago",
+          "time_text": "3 小时前",
           "liked": false,
           "count": 18,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "行业交流"
+          ]
         },
         {
           "id": "post-07",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-01",
-          "nickname": "Member 7",
-          "company": "Demo Co. 3",
-          "position": "Ops Manager",
+          "nickname": "会员7",
+          "company": "示例企业3",
+          "position": "运营经理",
           "verified": false,
           "created_at": 1796622000000,
-          "body": "Voyage log sample #7. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #7。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -406,17 +430,20 @@
           "like_count": 21,
           "liked_by_me": false,
           "review_status": "rejected",
-          "review_reason": "Image rights unclear, please re-upload with a licensed photo.",
+          "review_reason": "图片版权不明，请换用有授权的照片后重新提交。",
           "author_is_me": true,
-          "time_text": "4 hours ago",
+          "time_text": "4 小时前",
           "liked": false,
           "count": 21,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         }
       ]
     },
     "wait": 700,
-    "caption": "Mine tab: under-review badge on pending post; rejected post shows reason and Delete button (scope: Mine states)"
+    "caption": "Mine tab: 审核中 badge on the pending post; the rejected post shows its reason and the 删除 button (scope: Mine states)"
   },
   {
     "name": "09-tag-filter",
@@ -428,12 +455,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-02",
-          "nickname": "Member 1",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员1",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": false,
           "created_at": 1796635320000,
-          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #1。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -444,22 +471,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "38 minutes ago",
+          "time_text": "38 分钟前",
           "liked": false,
           "count": 3,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         },
         {
           "id": "post-08",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-02",
-          "nickname": "Member 8",
-          "company": "Demo Co. 4",
-          "position": "Founder",
+          "nickname": "会员8",
+          "company": "示例企业4",
+          "position": "创始人",
           "verified": true,
           "created_at": 1796619780000,
-          "body": "Voyage log sample #8. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #8。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -491,22 +521,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "4 hours ago",
+          "time_text": "4 小时前",
           "liked": false,
           "count": 24,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         },
         {
           "id": "post-15",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-02",
-          "nickname": "Member 15",
-          "company": "Demo Co. 1",
-          "position": "CEO",
+          "nickname": "会员15",
+          "company": "示例企业1",
+          "position": "总经理",
           "verified": false,
           "created_at": 1796604240000,
-          "body": "Voyage log sample #15. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #15。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -538,22 +571,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "9 hours ago",
+          "time_text": "9 小时前",
           "liked": true,
           "count": 45,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         },
         {
           "id": "post-21",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-01",
-          "nickname": "Member 21",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员21",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": false,
           "created_at": 1796117220000,
-          "body": "Voyage log sample #21. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #21。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -564,22 +600,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "6 days ago",
+          "time_text": "6 天前",
           "liked": false,
           "count": 63,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         },
         {
           "id": "post-26",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-06",
-          "nickname": "Member 26",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员26",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": true,
           "created_at": 1796029140000,
-          "body": "Voyage log sample #26. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #26。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -599,12 +638,15 @@
           "time_text": "2026-11-30",
           "liked": false,
           "count": 78,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         }
       ]
     },
     "wait": 700,
-    "caption": "horizontal tag filter: Site Visit chip active, list carries only tagged posts (scope: All + 6 preset tags)"
+    "caption": "horizontal tag filter: 企业走访 chip active, list carries only tagged posts (scope: 全部 + 6 preset tags)"
   },
   {
     "name": "10-pin-postid",
@@ -613,7 +655,7 @@
     "tap_expect": [
       {
         "selector": "#card-0 >> .card__name",
-        "text": "Member 26"
+        "text": "会员26"
       }
     ],
     "caption": "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top; DOM assertion on #card-0 nickname"
@@ -627,12 +669,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-02",
-          "nickname": "Member 1",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员1",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": false,
           "created_at": 1796635320000,
-          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #1。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -643,22 +685,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "38 minutes ago",
+          "time_text": "38 分钟前",
           "liked": false,
           "count": 3,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         },
         {
           "id": "post-02",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-03",
-          "nickname": "Member 2",
-          "company": "Demo Co. 3",
-          "position": "Ops Manager",
+          "nickname": "会员2",
+          "company": "示例企业3",
+          "position": "运营经理",
           "verified": true,
           "created_at": 1796633100000,
-          "body": "Voyage log sample #2. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #2。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "policy_briefing"
           ],
@@ -675,22 +720,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "1 hours ago",
+          "time_text": "1 小时前",
           "liked": false,
           "count": 6,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "政策速递"
+          ]
         },
         {
           "id": "post-03",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-04",
-          "nickname": "Member 3",
-          "company": "Demo Co. 4",
-          "position": "Founder",
+          "nickname": "会员3",
+          "company": "示例企业4",
+          "position": "创始人",
           "verified": false,
           "created_at": 1796630880000,
-          "body": "Voyage log sample #3. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #3。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "member_news"
           ],
@@ -722,22 +770,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "1 hours ago",
+          "time_text": "1 小时前",
           "liked": false,
           "count": 9,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "会员动态"
+          ]
         },
         {
           "id": "post-04",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-05",
-          "nickname": "Member 4",
-          "company": "Demo Co. 5",
-          "position": "BD Rep",
+          "nickname": "会员4",
+          "company": "示例企业5",
+          "position": "商务代表",
           "verified": true,
           "created_at": 1796628660000,
-          "body": "Voyage log sample #4. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #4。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "recruitment"
           ],
@@ -794,22 +845,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "2 hours ago",
+          "time_text": "2 小时前",
           "liked": false,
           "count": 12,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "招聘"
+          ]
         },
         {
           "id": "post-06",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-07",
-          "nickname": "Member 6",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员6",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": true,
           "created_at": 1796624220000,
-          "body": "Voyage log sample #6. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #6。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "industry_exchange"
           ],
@@ -820,22 +874,25 @@
           "review_status": "pending_review",
           "review_reason": null,
           "author_is_me": true,
-          "time_text": "3 hours ago",
+          "time_text": "3 小时前",
           "liked": false,
           "count": 18,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "行业交流"
+          ]
         },
         {
           "id": "post-07",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-01",
-          "nickname": "Member 7",
-          "company": "Demo Co. 3",
-          "position": "Ops Manager",
+          "nickname": "会员7",
+          "company": "示例企业3",
+          "position": "运营经理",
           "verified": false,
           "created_at": 1796622000000,
-          "body": "Voyage log sample #7. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #7。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -844,24 +901,27 @@
           "like_count": 21,
           "liked_by_me": false,
           "review_status": "rejected",
-          "review_reason": "Image rights unclear, please re-upload with a licensed photo.",
+          "review_reason": "图片版权不明，请换用有授权的照片后重新提交。",
           "author_is_me": true,
-          "time_text": "4 hours ago",
+          "time_text": "4 小时前",
           "liked": false,
           "count": 21,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         },
         {
           "id": "post-08",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-02",
-          "nickname": "Member 8",
-          "company": "Demo Co. 4",
-          "position": "Founder",
+          "nickname": "会员8",
+          "company": "示例企业4",
+          "position": "创始人",
           "verified": true,
           "created_at": 1796619780000,
-          "body": "Voyage log sample #8. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #8。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -893,22 +953,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "4 hours ago",
+          "time_text": "4 小时前",
           "liked": false,
           "count": 24,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         },
         {
           "id": "post-09",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-03",
-          "nickname": "Member 9",
-          "company": "Demo Co. 5",
-          "position": "BD Rep",
+          "nickname": "会员9",
+          "company": "示例企业5",
+          "position": "商务代表",
           "verified": false,
           "created_at": 1796617560000,
-          "body": "Voyage log sample #9. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #9。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "policy_briefing"
           ],
@@ -965,22 +1028,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "5 hours ago",
+          "time_text": "5 小时前",
           "liked": false,
           "count": 27,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "政策速递"
+          ]
         },
         {
           "id": "post-11",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-05",
-          "nickname": "Member 11",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员11",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": false,
           "created_at": 1796613120000,
-          "body": "Voyage log sample #11. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #11。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "member_news"
           ],
@@ -1012,22 +1078,25 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "6 hours ago",
+          "time_text": "6 小时前",
           "liked": false,
           "count": 33,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "会员动态"
+          ]
         },
         {
           "id": "post-12",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-06",
-          "nickname": "Member 12",
-          "company": "Demo Co. 3",
-          "position": "Ops Manager",
+          "nickname": "会员12",
+          "company": "示例企业3",
+          "position": "运营经理",
           "verified": true,
           "created_at": 1796610900000,
-          "body": "Voyage log sample #12. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #12。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "recruitment"
           ],
@@ -1084,15 +1153,18 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "7 hours ago",
+          "time_text": "7 小时前",
           "liked": false,
           "count": 36,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "招聘"
+          ]
         }
       ]
     },
     "wait": 800,
-    "caption": "AC5 default view at 388x844: publish FAB stacked above the concierge entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)"
+    "caption": "AC5 default view at 388x844: 发布 FAB stacked above the 管家 entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)"
   },
   {
     "name": "12-unauthorized",
@@ -1111,12 +1183,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-02",
-          "nickname": "Member 1",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员1",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": false,
           "created_at": 1796635320000,
-          "body": "Voyage log sample #1. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #1。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -1127,10 +1199,13 @@
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "38 minutes ago",
+          "time_text": "38 分钟前",
           "liked": false,
           "count": 3,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         }
       ]
     },
@@ -1157,12 +1232,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-07",
-          "nickname": "Member 6",
-          "company": "Demo Co. 2",
-          "position": "Marketing Lead",
+          "nickname": "会员6",
+          "company": "示例企业2",
+          "position": "市场总监",
           "verified": true,
           "created_at": 1796624220000,
-          "body": "Voyage log sample #6. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #6。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "industry_exchange"
           ],
@@ -1173,22 +1248,25 @@
           "review_status": "pending_review",
           "review_reason": null,
           "author_is_me": true,
-          "time_text": "3 hours ago",
+          "time_text": "3 小时前",
           "liked": false,
           "count": 18,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "行业交流"
+          ]
         },
         {
           "id": "post-07",
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-01",
-          "nickname": "Member 7",
-          "company": "Demo Co. 3",
-          "position": "Ops Manager",
+          "nickname": "会员7",
+          "company": "示例企业3",
+          "position": "运营经理",
           "verified": false,
           "created_at": 1796622000000,
-          "body": "Voyage log sample #7. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #7。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "site_visit"
           ],
@@ -1197,12 +1275,15 @@
           "like_count": 21,
           "liked_by_me": false,
           "review_status": "rejected",
-          "review_reason": "Image rights unclear, please re-upload with a licensed photo.",
+          "review_reason": "图片版权不明，请换用有授权的照片后重新提交。",
           "author_is_me": true,
-          "time_text": "4 hours ago",
+          "time_text": "4 小时前",
           "liked": false,
           "count": 21,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "企业走访"
+          ]
         }
       ]
     },
@@ -1211,7 +1292,7 @@
       "#card-1 >> .card__delete"
     ],
     "tap_wait": 800,
-    "caption": "Mine tab rejected post: Delete raises the secondary confirmation dialog (wx.showModal) before DELETE hits the API"
+    "caption": "Mine tab rejected post: 删除 raises the Chinese confirmation dialog (wx.showModal) before DELETE hits the API"
   },
   {
     "name": "15-event-detail-nav",
@@ -1222,12 +1303,12 @@
           "org_id": "org-demo-001",
           "site_id": "site-demo-01",
           "author_id": "staff-06",
-          "nickname": "Member 5",
-          "company": "Demo Co. 1",
-          "position": "CEO",
+          "nickname": "会员5",
+          "company": "示例企业1",
+          "position": "总经理",
           "verified": false,
           "created_at": 1796376000000,
-          "body": "Voyage log sample #5. Visited the member space this week and exchanged notes on resource matching between member enterprises. This body text is intentionally long so the six-line clamp and the Full text control are exercised on real cards: industry exchange, site visits, policy briefings and recruitment all happened in the same session, and the recap will be posted under the matching tag after review. Trailing sentence to push the text past six rendered lines.",
+          "body": "航海日志示例 #5。本周走访了会员空间，和几家会员企业当面交流资源对接的做法：上午看场地、下午谈合作，行业交流、企业走访、政策速递和招聘需求都发生在同一场活动里，回顾会在审核通过后按对应标签发布。这段正文本就是刻意写长的：本单要求正文超过六行折叠、点「全文」展开，文案必须真的超过六行，否则折叠控件不出现，截图也就证明不了这一条。如果只写一两行，校验的人无从判断折叠是不是真的生效，所以示例数据统一写满，让每张卡片都走一遍折叠路径。末尾再补一句，把渲染行数稳定地推过六行。",
           "tags": [
             "industry_exchange"
           ],
@@ -1240,19 +1321,22 @@
           ],
           "event": {
             "event_id": "evt-101",
-            "title": "December Member Open Day",
+            "title": "十二月会员开放日",
             "date": "2026-12-18",
-            "location": "Hall A"
+            "location": "A 厅"
           },
           "like_count": 15,
           "liked_by_me": false,
           "review_status": "approved",
           "review_reason": null,
           "author_is_me": false,
-          "time_text": "3 days ago",
+          "time_text": "3 天前",
           "liked": false,
           "count": 15,
-          "highlight": false
+          "highlight": false,
+          "tag_labels": [
+            "行业交流"
+          ]
         }
       ]
     },

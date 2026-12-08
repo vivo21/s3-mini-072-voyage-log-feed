@@ -1,5 +1,5 @@
 {
-  "navigationBarTitleText": "Voyage Log",
+  "navigationBarTitleText": "航海日志",
   "enablePullDownRefresh": true,
   "usingComponents": {
     "t-tabs": "/miniprogram_npm/tdesign-miniprogram/tabs/tabs",

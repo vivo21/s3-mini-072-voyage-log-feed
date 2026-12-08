@@ -12,6 +12,7 @@ const path = require("node:path");
 
 const { POSTS, NOW } = require("../core/mock-data");
 const { formatRelativeTime } = require("../core/relative-time");
+const { tagLabels } = require("../core/tag-config");
 
 function decorate(p) {
   return Object.assign({}, p, {
@@ -19,6 +20,8 @@ function decorate(p) {
     liked: p.liked_by_me,
     count: p.like_count,
     highlight: !!p.highlight,
+    // same projection the page makes: Chinese chips, latin tag codes untouched
+    tag_labels: tagLabels(p.tags),
   });
 }
 
@@ -66,8 +69,8 @@ const shots = [
     // review 12-07: 01 and 05 had identical sha256).
     data: { feedList: [byId("post-10")] },
     wait: 700,
-    tap_expect: [{ selector: "#card-0 >> .card__more", text: "Full text" }],
-    caption: "body clamped to 6 lines with Full text control on a one-image card (scope: collapsed beyond 6 lines)",
+    tap_expect: [{ selector: "#card-0 >> .card__more", text: "全文" }],
+    caption: "body clamped to 6 lines, fold control reads 全文, on a one-image card (scope: collapsed beyond 6 lines)",
   },
   {
     name: "06-fulltext-expanded",
@@ -78,8 +81,8 @@ const shots = [
     // "#card-0 >> .card__more" = host via id, then the control inside it.
     tap: ["#card-0 >> .card__more"],
     tap_wait: 800,
-    tap_expect: [{ selector: "#card-0 >> .card__more", text: "Collapse" }],
-    caption: "after tapping Full text: clamp removed, control flips to Collapse (same one-image card as 05)",
+    tap_expect: [{ selector: "#card-0 >> .card__more", text: "收起" }],
+    caption: "after tapping 全文: clamp removed, control flips to 收起 (same one-image card as 05)",
   },
   {
     name: "07-event-card",
@@ -91,13 +94,13 @@ const shots = [
     name: "08-mine-review",
     data: { tab: "mine", feedList: [byId("post-06"), byId("post-07")] },
     wait: 700,
-    caption: "Mine tab: under-review badge on pending post; rejected post shows reason and Delete button (scope: Mine states)",
+    caption: "Mine tab: 审核中 badge on the pending post; the rejected post shows its reason and the 删除 button (scope: Mine states)",
   },
   {
     name: "09-tag-filter",
     data: { tag: "site_visit", feedList: tagSite },
     wait: 700,
-    caption: "horizontal tag filter: Site Visit chip active, list carries only tagged posts (scope: All + 6 preset tags)",
+    caption: "horizontal tag filter: 企业走访 chip active, list carries only tagged posts (scope: 全部 + 6 preset tags)",
   },
   {
     name: "10-pin-postid",
@@ -106,14 +109,14 @@ const shots = [
     // The assertion is what makes this shot trustworthy: without it a lost
     // query string silently produced a plain default-feed screenshot whose
     // caption still claimed post-26 was pinned (caught in review, 12-07).
-    tap_expect: [{ selector: "#card-0 >> .card__name", text: "Member 26" }],
+    tap_expect: [{ selector: "#card-0 >> .card__name", text: "会员26" }],
     caption: "AC4 deep link feed?post_id=post-26: post (older than page 1) pinned to top; DOM assertion on #card-0 nickname",
   },
   {
     name: "11-default-feed",
     data: { feedList: page1 },
     wait: 800,
-    caption: "AC5 default view at 388x844: publish FAB stacked above the concierge entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)",
+    caption: "AC5 default view at 388x844: 发布 FAB stacked above the 管家 entry at bottom-right, gap 16rpx; pull-to-refresh and infinite scroll wired (enablePullDownRefresh + onReachBottom)",
   },
   {
     name: "12-unauthorized",
@@ -137,7 +140,7 @@ const shots = [
     wait: 700,
     tap: ["#card-1 >> .card__delete"],
     tap_wait: 800,
-    caption: "Mine tab rejected post: Delete raises the secondary confirmation dialog (wx.showModal) before DELETE hits the API",
+    caption: "Mine tab rejected post: 删除 raises the Chinese confirmation dialog (wx.showModal) before DELETE hits the API",
   },
   {
     name: "15-event-detail-nav",

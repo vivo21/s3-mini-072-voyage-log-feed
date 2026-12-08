@@ -1,9 +1,9 @@
 // Relative time rendering for feed cards (single pure function, so the
 // card component and the unit tests cannot drift apart).
 //
-// Contract from the ticket:
-//   just now / N minutes ago / N hours ago; if more than 7 days, show date.
-// The 1..7 day band reads "N days ago"; AC boundaries are pinned at exactly
+// Contract from the ticket, Chinese copy quoted verbatim:
+//   刚刚 / N 分钟前 / N 小时前; if more than 7 days, show the date.
+// The 1..7 day band reads "N 天前"; AC boundaries are pinned at exactly
 // 60s / 60min / 24h / 7d in the tests.
 
 import type { TimeInput } from "./time-input";
@@ -33,10 +33,10 @@ export function formatRelativeTime(createdAt: TimeInput, now?: TimeInput): strin
   if (Number.isNaN(then) || Number.isNaN(ref)) return "";
   const diff = ref - then;
   // Future timestamps (device/server clock skew) must not print negative
-  // counts; clamp into "just now".
-  if (diff < MINUTE) return "just now";
-  if (diff < HOUR) return Math.floor(diff / MINUTE) + " minutes ago";
-  if (diff < DAY) return Math.floor(diff / HOUR) + " hours ago";
-  if (diff < 7 * DAY) return Math.floor(diff / DAY) + " days ago";
+  // counts; clamp into "刚刚".
+  if (diff < MINUTE) return "刚刚";
+  if (diff < HOUR) return Math.floor(diff / MINUTE) + " 分钟前";
+  if (diff < DAY) return Math.floor(diff / HOUR) + " 小时前";
+  if (diff < 7 * DAY) return Math.floor(diff / DAY) + " 天前";
   return formatDate(then);
 }

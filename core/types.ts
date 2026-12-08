@@ -46,6 +46,9 @@ export interface PostViewModel extends Post {
   liked: boolean;
   count: number;
   highlight: boolean;
+  // Chinese chips for the card ("#行业交流"); `tags` keeps the latin codes the
+  // API filters on
+  tag_labels: string[];
 }
 
 export interface LikeState {
