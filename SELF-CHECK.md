@@ -89,13 +89,15 @@ M2/M3 在本轮 like-manager 重构后重写了语义（原 M2 依赖 `snapshot`
 - `text-length` 独立 oracle：中英文各三个边界点（150/151 中文字、300/301 英文单位、换行计整行）。
 - 「旧实现 vs 新实现」差异量不适用（无旧实现），由 4.4 变异体代替。
 
-## 4.6 仓库与可访问性（**放行后动作，当前未完成**）
+## 4.6 仓库与可访问性（已完成，实测回读）
 
-- [x] git 基线本地干净：`git status` clean。
-- [x] `.gitattributes` `* -text` 已放（防 clone 后哈希全红）。
-- [ ] 远程 push：计划 `vivo21/s3-mini-072-voyage-log-feed`（public），走 Deploy key + SSH（`github.com:443` 被本机代理拦）；每仓库单独生成 `~/.ssh/clawhunt_p2268`。
-- [ ] 匿名 raw 逐字节核对 + 全新 clone 跑 `npm test`（58/58）+ `scripts/linkcheck.py`。
-以上四项属放行后步骤，自查报告不预先声称。
+- [x] 交付提交：`0f8e6d7`（`p2268: localise every user-visible string to Chinese (rework round 1)`），已 push。
+- [x] 远程 HEAD 回读：`git ls-remote origin -h refs/heads/main` → `0f8e6d76d81a89c3ccef4d7be8a3f97cf5b93177`。
+- [x] 匿名取回（不带任何凭据，codeload）：`https://codeload.github.com/vivo21/s3-mini-072-voyage-log-feed/tar.gz/0f8e6d7` → 1,282,690 字节。
+- [x] 逐字节一致：匿名包 1288 个文件 vs 本地工作树 1288 个，**0 个只在单侧、0 个内容不同**（sha256 全等）。
+- [x] 匿名副本从零跑通：`npm ci`（4 packages / 12s）→ `npm test` **58/58**；`node scripts/mutcheck.cjs` **8/8 killed**；截图 manifest 15/15 字节与 sha256 全等、4/4 断言 ok。
+- [x] `.gitattributes` `* -text` 保持（防 clone 后换行转换把哈希校验打红）。
+- 说明：本文件 4.6 这一节的补记在紧随 `0f8e6d7` 之后的一个**只改本文档**的提交里；代码内容以 `0f8e6d7` 为准。
 
 ## 4.7 自述一致性（R3，数字当场回读）
 
